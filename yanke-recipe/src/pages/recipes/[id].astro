@@ -20,7 +20,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
   <article class="recipe" data-id={r.id} data-title={r.title} data-servings={r.servings ?? ''}>
     <img class="hero" src={`/photos/${r.photo}-l.webp`} alt={r.title} width="800" height="1000" />
     <div class="body">
-      {r.pr && <p><b class="pr">PR</b> 企業の提供を受けた投稿のレシピです</p>}
+      {r.prLabel && <p><b class="pr">PR</b> 企業の提供を受けた投稿のレシピです</p>}
       <div class="title">
         <h1>{r.title}</h1>
         <button class="heart" type="button" data-fav={r.id} aria-pressed="false" aria-label="お気に入り"></button>

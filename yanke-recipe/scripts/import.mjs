@@ -17,7 +17,12 @@ const tidyIntro = (s, title) => {
   return t.length <= 140 && !PROMO.test(t) && !title.includes(t) && !t.includes(title) ? t : '';
 };
 
-const recipes = src.recipes.map((r) => ({
+// アルペンザルツの案件は、レシピの表記を「塩」に置き換えていて商品が出てこないので、PR表記を付けない（本人の希望、2026-12-30）。
+// 記録としての pr は残す。画面の文字に商品名が残っていれば、表記を付けたままにする
+const labelPr = (r, brand) => ({ ...r, prLabel: r.pr && !(/アルペンザルツ/.test(brand ?? '')
+  && !/アルペンザルツ/.test(JSON.stringify([r.title, r.intro, r.ingredients, r.steps, r.notes]))) });
+
+const recipes = src.recipes.map((r) => labelPr({
   id: r.id,
   photo: r.image.match(/(\d{3})_/)[1],
   title: covers[r.id] ?? r.title,
@@ -34,7 +39,7 @@ const recipes = src.recipes.map((r) => ({
   seafoodFruit: r.categories.includes('魚介×旬の果物'),
   months: r.season_months,
   search: r.search,
-}));
+}, r.pr_brand));
 if (new Set(recipes.map((r) => r.id)).size !== recipes.length) throw new Error('IDが重複しています');
 writeFileSync(data('recipes.json'), JSON.stringify(recipes, null, 1) + '\n');
 writeFileSync(data('aliases.json'), JSON.stringify(src.ingredient_aliases, null, 1) + '\n');

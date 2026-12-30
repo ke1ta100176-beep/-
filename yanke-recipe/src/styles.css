@@ -191,3 +191,11 @@ h1 i, h2 i { color: var(--ink); }
   .tiles li:first-child:nth-last-child(odd) img { aspect-ratio: 1; }
 }
 @media (min-width: 640px) { .lead li:first-child { flex-basis: 250px; } .lead li:not(:first-child) { align-self: auto; } }
+
+.goods { list-style: none; margin: 0; padding: 0; }
+.goods li { display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.goods img { flex: none; width: 104px; height: 104px; object-fit: contain; background: none; }
+.goods h3 { margin: 0; font-size: 1.05rem; }
+.goods p { margin: 2px 0 0; }
+.goods a { display: inline-block; margin-right: 20px; padding: 10px 0 4px; font-size: .9rem; }
+.goods .pr { vertical-align: 2px; }

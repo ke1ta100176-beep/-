@@ -13,7 +13,7 @@ npm run build    # dist/ に出力
 - `data/aliases.json`: 「ホタテ・帆立」のような表記の揺れの辞書（同じ手順で作られる）
 - `data/titles-from-covers.json`: 表紙写真から読み取った料理名。取り込み時に優先する（運営者の確認待ち）
 - `public/photos/`: `node scripts/photos.mjs <写真フォルダ>` で作る
-- `data/kitchen.json`: 「ヤンケの愛用品」に載せる調味料（運営者の確認待ち）
+- `data/kitchen.json`: 「ヤンケの愛用品」に載せる品。1品ごとに `name` のほか、`detail`（種類）、`why`（本人の一言）、`image`（`public/goods/` に置いた画像のパス）、`link`（楽天アフィリエイトのリンク）、`pr`（案件の商品）を書ける。ないものは表示されない。`check` は本人への確認事項で、画面には出ない。画像に使えるのは、本人の写真、メーカーの許可を得た画像、楽天アフィリエイトのリンク作成画面の画像（切り抜きや文字入れは不可で、`link` も必要）だけ
 - `brand/`: 公式ロゴの元画像。`node scripts/brand.mjs` でアイコンなどを作る。形と色は変えない
 - `SITE_URL=https://… npm run build` とすると、共有したときの画像が有効になる
 
