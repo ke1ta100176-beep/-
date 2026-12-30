@@ -1,5 +1,5 @@
 :root {
-  --paper: #f6f1e7; --ink: #2b2620; --soft: #6f6558; --line: #ddd3c2; --accent: #8a3b24;
+  --paper: #f6f1e7; --ink: #2b2620; --soft: #6f6558; --line: #ddd3c2; --accent: #3b5a6e;
   --mincho: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", serif;
 }
 * { box-sizing: border-box; }
@@ -13,9 +13,13 @@ button, input, select { font: inherit; color: inherit; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .pr { display: inline-block; padding: 0 .5em; margin-right: .6em; border: 1px solid var(--soft); font-size: .75rem; font-weight: 400; line-height: 1.6; }
 
-header.site { padding: 20px; text-align: center; font: 600 1.2rem var(--mincho); letter-spacing: .12em; }
-header.site a { text-decoration: none; }
-footer.site { padding: 56px 20px calc(96px + env(safe-area-inset-bottom)); text-align: center; color: var(--soft); font-size: .8rem; }
+header.site { padding: 12px 20px; font: 600 1.15rem var(--mincho); letter-spacing: .1em; }
+header.site a { display: flex; justify-content: center; align-items: center; gap: 10px; text-decoration: none; }
+header.site img { width: 40px; background: none; }
+header.site.home { padding: 32px 20px 8px; }
+header.site.home img { width: 150px; margin: auto; }
+footer.site { margin-top: 72px; padding: 48px 20px calc(110px + env(safe-area-inset-bottom)); background: var(--accent); color: #fff; text-align: center; font-size: .9rem; }
+footer.site img { width: 130px; margin: 0 auto 20px; background: none; }
 main { max-width: 1040px; margin: auto; }
 
 #search { padding: 0 20px; }
@@ -59,7 +63,7 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 .scale button { min-width: 52px; min-height: 44px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--soft); cursor: pointer; }
 .scale [aria-pressed="true"] { color: var(--ink); border-color: var(--accent); }
 .wide { display: block; width: 100%; min-height: 52px; margin-top: 24px; border: 1px solid var(--ink); background: none; cursor: pointer; }
-.fill { background: var(--ink); color: var(--paper); }
+.fill { background: var(--accent); color: var(--paper); }
 #copy-text { width: 100%; padding: 12px; font: inherit; }
 
 .title { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
@@ -100,15 +104,15 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 .steps li.line { border-top: 1px solid var(--line); }
 .ing .memo, .note { color: var(--soft); font-size: .9rem; }
 .ing .memo { white-space: pre-line; }
-.movie { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 54px; margin-top: 22px; background: var(--ink); color: var(--paper); text-decoration: none; }
+.movie { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 54px; margin-top: 22px; background: var(--accent); color: var(--paper); text-decoration: none; }
 .movie::before { content: ""; border: solid transparent; border-width: 7px 0 7px 12px; border-left-color: currentColor; }
 .movie small { opacity: .75; }
 
 .intro-block { padding: 16px 20px 0; }
-.intro-block h1 { font-size: 2rem; letter-spacing: .04em; }
+.intro-block h1 { font-size: 1.35rem; text-align: center; letter-spacing: .04em; }
 .intro-block form { display: flex; margin-top: 24px; }
 .intro-block #q { flex: 1; min-width: 0; }
-.intro-block button { flex: none; padding: 0 20px; border: 1px solid var(--ink); cursor: pointer; }
+.intro-block button { flex: none; padding: 0 20px; border: 1px solid var(--accent); cursor: pointer; }
 
 .shelf { padding: 0 20px; }
 .shelf-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }

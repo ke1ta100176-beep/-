@@ -1,0 +1,22 @@
+// 公式ロゴ（brand/）から、サイトで使う大きさの画像とアイコンを作る。形と色は変えない。
+// 使い方: node scripts/brand.mjs
+import sharp from 'sharp';
+
+const root = new URL('../', import.meta.url).pathname;
+const src = (c) => `${root}brand/logo-${c}.png`;
+const PAPER = '#f6f1e7', NAVY = '#3b5a6e';
+// 丸い印だけを切り出す（元画像の左上）
+const mark = (c) => sharp(src(c)).extract({ left: 0, top: 0, width: 370, height: 370 }).png().toBuffer();
+
+for (const c of ['navy', 'white']) {
+  await sharp(src(c)).resize({ width: 480 }).webp({ lossless: true }).toFile(`${root}public/brand/logo-${c}.webp`);
+  await sharp(await mark(c)).resize(144).webp({ lossless: true }).toFile(`${root}public/brand/mark-${c}.webp`);
+}
+const icon = async (size, inner, bg, c, file) => sharp({ create: { width: size, height: size, channels: 4, background: bg } })
+  .composite([{ input: await sharp(await mark(c)).resize(Math.round(size * inner)).toBuffer() }]).png().toFile(`${root}public/${file}`);
+await icon(64, 1, { r: 0, g: 0, b: 0, alpha: 0 }, 'navy', 'favicon.png');
+await icon(180, 0.7, NAVY, 'white', 'apple-touch-icon.png');
+await icon(192, 0.7, NAVY, 'white', 'brand/icon-192.png');
+await icon(512, 0.62, NAVY, 'white', 'brand/icon-512.png');
+await sharp({ create: { width: 1200, height: 630, channels: 3, background: PAPER } })
+  .composite([{ input: await sharp(src('navy')).resize({ height: 470 }).toBuffer() }]).png().toFile(`${root}public/brand/share.png`);

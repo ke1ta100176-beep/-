@@ -14,3 +14,5 @@ npm run build    # dist/ に出力
 - `data/titles-from-covers.json`: 表紙写真から読み取った料理名。取り込み時に優先する（運営者の確認待ち）
 - `public/photos/`: `node scripts/photos.mjs <写真フォルダ>` で作る
 - `data/kitchen.json`: 「ヤンケの台所」に載せる調味料（運営者の確認待ち）
+- `brand/`: 公式ロゴの元画像。`node scripts/brand.mjs` でアイコンなどを作る。形と色は変えない
+- `SITE_URL=https://… npm run build` とすると、共有したときの画像が有効になる
