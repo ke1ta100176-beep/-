@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { reflow } from '../src/lib/reflow.mjs';
+import { mend } from './mend.mjs';
 
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const data = (n) => new URL(`../data/${n}`, import.meta.url);
@@ -51,7 +52,7 @@ for (const [key, whole, , words] of PARTS) {
 }
 
 // まとめ投稿など、ほかの投稿と重複するレシピは載せない。古いURLは残したほうへ送る（astro.config.mjs）
-const shown = src.recipes.filter((r) => !r.hidden);
+const shown = src.recipes.filter((r) => !r.hidden).map(mend);
 const moved = Object.fromEntries(src.recipes.filter((r) => r.hidden && r.merged_into).map((r) => [r.id, r.merged_into]));
 const recipes = shown.map((r) => labelPr({
   id: r.id,
@@ -65,7 +66,7 @@ const recipes = shown.map((r) => labelPr({
     name: g.name,
     items: g.items.map((i) => (i.type === 'note' ? { note: i.text } : { name: i.name, amount: i.amount, parts: i.amount_parts })),
   })),
-  steps: r.steps.map((s) => ({ ...s, text: reflow(s.text) })), notes: r.cooking_notes, review: r.needs_review,
+  steps: r.steps, notes: r.cooking_notes, review: r.needs_review,
   types: r.types, occasions: r.occasions, dressing: r.has_dressing, products: r.uses_products ?? [],
   seafoodFruit: r.categories.includes('魚介×旬の果物'),
   months: r.season_months,
@@ -86,7 +87,7 @@ const folder = dirname(process.argv[2]);
 const dressings = read(join(folder, 'dressings.json')).map((d) => ({
   id: d.id, name: d.name, group: d.group, basic: d.basic,
   items: d.items.map((i) => ({ name: i.name, amount: i.amount, parts: i.amount_parts })),
-  steps: d.steps.map(reflow), note: d.note, pairs: d.pairs, recipes: live(d.recipes),
+  steps: d.steps.map((s) => reflow(s)), note: d.note, pairs: d.pairs, recipes: live(d.recipes),
   fits: Object.fromEntries(Object.entries(d.pairs_by_recipe).map(([id, foods]) => [moved[id] ?? id, foods])), // 料理ごとの合う食材
 }));
 const pantry = read(join(folder, 'pantry.json')).map((p) => ({ name: p.name, group: p.group, recipes: live(p.recipes) }));

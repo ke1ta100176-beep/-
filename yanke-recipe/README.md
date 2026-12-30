@@ -10,6 +10,7 @@ npm run build    # dist/ に出力
 ```
 
 - `data/recipes.json`: サイトが読むデータ。`node scripts/import.mjs <recipes_clean.json>` で作り直す（直接は編集しない）
+- `scripts/mend.mjs`: 取り込むときに、補足が作り方に混ざったもの、見出しや番号の乱れ、誤字を直し、加熱の注意を足す
 - `data/aliases.json`: 「ホタテ・帆立」のような表記の揺れの辞書（同じ手順で作られる）
 - `data/dressings.json`、`data/pantry.json`: ドレッシングのページと、常備品のページのデータ（同じ手順で作られる）
 - `data/moved.json`: まとめ投稿などの重複として外したレシピと、残したレシピの対応。古いURLは残したほうへ送る（同じ手順で作られる）
