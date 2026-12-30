@@ -16,3 +16,7 @@ npm run build    # dist/ に出力
 - `data/kitchen.json`: 「ヤンケの愛用品」に載せる調味料（運営者の確認待ち）
 - `brand/`: 公式ロゴの元画像。`node scripts/brand.mjs` でアイコンなどを作る。形と色は変えない
 - `SITE_URL=https://… npm run build` とすると、共有したときの画像が有効になる
+
+## 配信
+
+Cloudflare Workers Builds が、作業用ブランチへの push のたびにサイトを作り直して配信する（設定は `wrangler.jsonc`、Node.js の版は `.node-version`）。Cloudflare 側の設定は、Root directory が `/yanke-recipe`、Build command が `npm run build`、Deploy command が `npx wrangler deploy`。
