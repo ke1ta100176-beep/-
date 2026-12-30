@@ -30,9 +30,9 @@ const recipes = src.recipes.map((r) => ({
     items: g.items.map((i) => (i.type === 'note' ? { note: i.text } : { name: i.name, amount: i.amount, parts: i.amount_parts })),
   })),
   steps: r.steps, notes: r.cooking_notes, review: r.needs_review,
-  types: r.types ?? r.categories, occasions: r.occasions ?? [], dressing: r.has_dressing ?? false,
+  types: r.types, occasions: r.occasions, dressing: r.has_dressing, products: r.uses_products ?? [],
   seafoodFruit: r.categories.includes('魚介×旬の果物'),
-  months: r.season_months ?? [],
+  months: r.season_months,
   search: r.search,
 }));
 if (new Set(recipes.map((r) => r.id)).size !== recipes.length) throw new Error('IDが重複しています');

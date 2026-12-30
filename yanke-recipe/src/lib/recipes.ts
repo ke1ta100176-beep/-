@@ -6,7 +6,7 @@ export interface Recipe {
   servings: string | null; time: string | null; difficulty: number | null;
   ingredients: { name: string | null; items: Item[] }[];
   steps: { section: string | null; label: string | null; text: string }[];
-  notes: string[]; review: string[]; types: string[]; occasions: string[]; dressing: boolean; seafoodFruit: boolean; months: number[];
+  notes: string[]; review: string[]; types: string[]; occasions: string[]; dressing: boolean; products: string[]; seafoodFruit: boolean; months: number[];
   search: { title_keys: string[]; ingredient_keys: string[]; text: string };
 }
 export const recipes = raw as unknown as Recipe[];
@@ -16,7 +16,7 @@ const DRESSING = 'ドレッシング・ソース';
 
 /** 絞り込みに使う分類。旬の月は m1〜m12 */
 const tagsOf = (r: Recipe) => [...new Set([
-  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...r.months.map((m) => `m${m}`),
+  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...(r.products.length ? ['アルペンザルツ'] : []), ...r.months.map((m) => `m${m}`),
 ])];
 
 /** ブラウザに渡す検索索引。キーを短くして軽くしている */
@@ -34,10 +34,10 @@ const order = (want: string[], have: string[]) => {
   return [...want.filter((x) => all.includes(x)), ...all.filter((x) => !want.includes(x))];
 };
 export const types = order(
-  ['前菜・サラダ', 'スープ', '魚のメイン', '肉のメイン', 'パスタ・ごはん', 'パン・サンド', DRESSING, 'デザート'],
+  ['前菜・サラダ', 'スープ', '魚のメイン', '肉のメイン', 'パスタ・ごはん', 'パン・サンド', '野菜のおかず・付け合わせ', DRESSING, 'デザート・ドリンク'],
   recipes.flatMap((r) => r.types),
 ).filter((t) => t !== FRUIT);
-export const occasions = [FRUIT, ...order([], recipes.flatMap((r) => r.occasions))];
+export const occasions = [FRUIT, ...order(['おもてなし', 'お酒に合う', '記念日・クリスマス', 'お正月', 'ハロウィン'], recipes.flatMap((r) => r.occasions))];
 export const categories = [...types, ...occasions];
 
 /** その月が旬の料理を、人気順に */

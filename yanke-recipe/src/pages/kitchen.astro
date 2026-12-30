@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import groups from '../../data/kitchen.json';
 import aliases from '../../data/aliases.json';
-import { index } from '../lib/recipes';
+import { index, inCategory } from '../lib/recipes';
 import { find } from '../lib/search.mjs';
 const count = (q: string) => find(index, { q }, aliases).length;
 ---
@@ -16,8 +16,8 @@ const count = (q: string) => find(index, { q }, aliases).length;
     </section>)}
     <section>
       <h2>おすすめの塩</h2>
-      <ul class="toc"><li><div><b><i class="pr">PR</i>アルペンザルツ</b></div></li></ul>
-      <p class="note">PR（企業案件）として紹介している商品です。レシピの「塩」は、お手持ちの塩でも作れます。</p>
+      <ul class="toc"><li><a href="/recipes/?cat=アルペンザルツ"><b><i class="pr">PR</i>アルペンザルツ</b><span>{inCategory("アルペンザルツ").length}品</span></a></li></ul>
+      <p class="note">PR（企業案件）として紹介している商品です。この塩を使った投稿のレシピを見られます。材料の「塩」は、お手持ちの塩でも作れます。</p>
     </section>
   </div>
 </Base>
