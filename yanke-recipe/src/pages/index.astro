@@ -5,6 +5,12 @@ import Card from '../components/Card.astro';
 import { types, occasions, inCategory, popular, season } from '../lib/recipes';
 const seasons = Array.from({ length: 12 }, (_, n) => season(n + 1));
 const now = Number(new Date().toLocaleString('en', { timeZone: 'Asia/Tokyo', month: 'numeric' }));
+// 行事が近い間だけ、いちばん上に出す特集。from と to は月×100＋日
+const events = [
+  { name: 'ハロウィンのごちそう', en: 'Halloween', cat: 'ハロウィン', from: 1001, to: 1031 },
+  { name: 'クリスマスのごちそう', en: 'Christmas', cat: '記念日・クリスマス', from: 1120, to: 1225 },
+  { name: 'お正月のごちそう', en: 'New Year', cat: 'お正月', from: 1226, to: 107 },
+];
 const link = (c: string) => `/recipes/?cat=${encodeURIComponent(c)}`;
 // 分類の写真は、ほかの項目と重ならない人気の料理を選ぶ
 const used = new Set<string>();
@@ -23,6 +29,21 @@ const toc = [{ en: 'Menu', name: '料理の種類', items: types }, { en: 'Occas
       <button class="fill">検索</button>
     </form>
   </div>
+
+  {events.map((e) => <section class="shelf event" data-from={e.from} data-to={e.to} hidden>
+    <div class="shelf-head"><h2><i lang="en">{e.en}</i>{e.name}</h2><a href={link(e.cat)}>すべて見る</a></div>
+    <ul class="row lead">{inCategory(e.cat).slice(0, 10).map((r) => <Card r={r} />)}</ul>
+  </section>)}
+  <script is:inline>
+    // 開いた日に合う特集だけを出す。画面が動かないよう、表示される前に決める
+    (() => {
+      const d = new Date(), today = (d.getMonth() + 1) * 100 + d.getDate();
+      document.querySelectorAll('.event').forEach((s) => {
+        const from = Number(s.dataset.from), to = Number(s.dataset.to);
+        s.hidden = !(from <= to ? today >= from && today <= to : today >= from || today <= to);
+      });
+    })();
+  </script>
 
   <section class="shelf" id="season">
     <div class="shelf-head"><h2><i lang="en">Seasonal</i><span id="month">{now}</span>月のおすすめ</h2><a id="season-all" href={link(`m${now}`)}>すべて見る</a></div>

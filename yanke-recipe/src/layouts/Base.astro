@@ -29,9 +29,7 @@ const name = title ? `${title}｜やんけ RECIPE BOOK` : 'やんけ RECIPE BOOK
   </head>
   <body>
     <header class:list={['site', { home }]}>
-      {home
-        ? <img src="/brand/logo-navy.webp" alt="やんけ RECIPE BOOK" width="480" height="544" />
-        : <a href="/"><img src="/brand/header-navy.webp" alt="やんけ RECIPE BOOK" width="986" height="200" /></a>}
+      <a href="/"><img src="/brand/header-navy.webp" alt="やんけ RECIPE BOOK" width="986" height="200" /></a>
     </header>
     <main><slot /></main>
     <p id="toast" role="status"></p>

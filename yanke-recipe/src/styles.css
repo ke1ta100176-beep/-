@@ -229,3 +229,23 @@ footer.site a { display: inline-block; padding: 10px 12px; }
 .cards a img { border-radius: 6px; }
 .cards .heart { top: 6px; right: 6px; width: 44px; height: 44px; }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 32px 18px; } }
+/* 見出しは日本語を主役にし、欧文は小さく添える */
+h1 i, h2 i { font-size: .82rem; letter-spacing: .08em; color: var(--soft); }
+h1:has(i), section h2:has(i), .shelf-head h2:has(i), .page h2:has(i) { font-size: 1.35rem; line-height: 1.45; font-weight: 600; color: var(--ink); }
+/* トップ：ロゴを小さくし、最初の画面に料理写真を1枚まるごと入れる */
+header.site.home { padding: 14px 20px 6px; }
+header.site.home img { width: 190px; margin: 0; }
+.intro-block { padding-top: 0; }
+.intro-block h1 { font-size: .9rem; }
+.intro-block form { margin-top: 8px; }
+.intro-block #q, .intro-block button { min-height: 48px; }
+.event { margin-top: 18px; }
+.event .row { margin-top: 10px; }
+.lead li:first-child { flex-basis: clamp(190px, calc((100svh - 310px) * .8), min(calc(100vw - 40px), 420px)); }
+/* 特集が出ている間は、月のおすすめを同じ大きさの列にする */
+.event:not([hidden]) ~ #season .lead li:first-child { flex-basis: min(62vw, 250px); }
+.event:not([hidden]) ~ #season .lead li:not(:first-child) { align-self: auto; }
+/* 特集がない時期は、月のおすすめが最初の画面に来る */
+main:not(:has(.event:not([hidden]))) #season { margin-top: 18px; }
+main:not(:has(.event:not([hidden]))) #season .row { margin-top: 10px; }
+main:not(:has(.event:not([hidden]))) #season .lead li:first-child { flex-basis: clamp(190px, calc((100svh - 366px) * .8), min(calc(100vw - 40px), 420px)); }
