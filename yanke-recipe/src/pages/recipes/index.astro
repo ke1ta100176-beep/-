@@ -7,7 +7,7 @@ const first = popular.slice(0, 24);
 <Base title="レシピをさがす" here="/recipes/">
   <h1 class="visually-hidden">レシピをさがす</h1>
   <form id="search" role="search">
-    <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名　例：ホタテ みかん" aria-label="食材や料理名で検索" />
+    <div class="stick"><input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名　例：ホタテ みかん" aria-label="食材や料理名で検索" /></div>
     <div class="cats" role="group" aria-label="カテゴリ">
       <button type="button" data-cat="" aria-pressed="true">すべて</button>
       <button type="button" data-cat="fav" aria-pressed="false">お気に入り</button>
@@ -24,7 +24,7 @@ const first = popular.slice(0, 24);
     </div>
   </form>
   <p id="none" hidden></p>
-  <ul id="list" class="cards">{first.map((r, n) => <Card r={r} eager={n < 2} />)}</ul>
+  <ul id="list" class="cards">{first.map((r, n) => <Card r={r} eager={n < 4} />)}</ul>
   <button id="more" class="more" type="button">もっと見る</button>
 </Base>
 
@@ -90,7 +90,13 @@ const first = popular.slice(0, 24);
     if (shown > PAGE) u.set('n', String(shown));
     history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
   }
-  const fresh = () => { shown = PAGE; render(); };
+  const fresh = () => {
+    shown = PAGE;
+    // 下まで見てから検索したときは、結果の先頭に戻す
+    const top = document.querySelector<HTMLElement>('header.site')!.offsetHeight;
+    if (scrollY > top) scrollTo({ top });
+    render();
+  };
 
   q.addEventListener('input', fresh);
   sort.addEventListener('change', fresh);

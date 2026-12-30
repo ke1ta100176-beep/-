@@ -217,3 +217,15 @@ footer.site a { display: inline-block; padding: 10px 12px; }
 #cook .use li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 9px 0; }
 #cook .use li + li { border-top: 1px solid var(--line); }
 #cook .use .amount { flex: none; max-width: 55%; text-align: right; font-weight: 600; }
+/* 一覧：2列で並べ、検索欄は上に残す */
+#search { display: contents; }
+.stick { position: sticky; z-index: 1; top: 0; padding: 8px 20px; background: var(--paper); }
+#search .cats { margin: 2px 0 0; }
+#search .bar { margin: 8px 20px; }
+#none { padding: 0 20px 20px; margin: 0; }
+.cards { grid-template-columns: 1fr 1fr; gap: 28px 12px; padding: 0 20px; }
+.cards h2 { padding: 8px 0 0; font-size: .95rem; }
+.cards p { padding: 0; font-size: .8rem; }
+.cards a img { border-radius: 6px; }
+.cards .heart { top: 6px; right: 6px; width: 44px; height: 44px; }
+@media (min-width: 640px) { .cards { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 32px 18px; } }
