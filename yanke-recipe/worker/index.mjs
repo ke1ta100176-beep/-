@@ -1,7 +1,8 @@
 // すべてのページ・写真・検索データの手前で合言葉を確かめる。
 // 例外は wrangler.jsonc の run_worker_first で外した、入力画面に使うロゴやアイコンだけ
 import site from '../data/site.json';
-import { COOKIE, DAYS, issue, matches, normalize, readCookie, valid } from './gate.mjs';
+import conf from './passcode.json';
+import { COOKIE, DAYS, readCookie, tokenFor, valid } from './gate.mjs';
 import { gatePage } from './page.mjs';
 
 function gate(url, status, error) {
@@ -19,27 +20,24 @@ function gate(url, status, error) {
 
 export default {
   async fetch(request, env) {
-    const pass = env.SITE_PASSCODE;
-    // 合言葉をまだ設定していない間は、これまでどおり誰でも見られる
-    if (!normalize(pass)) return env.ASSETS.fetch(request);
-
     const url = new URL(request.url);
     if (request.method === 'POST') {
       const { success } = await env.TRIES.limit({ key: request.headers.get('cf-connecting-ip') ?? 'unknown' });
       if (!success) return gate(url, 429, '回数が多すぎます。1分ほど待ってから、もう一度お試しください。');
       const form = await request.formData().catch(() => null);
-      if (!(await matches(form?.get('pass'), pass))) return gate(url, 403, '合言葉が違うようです。もう一度お試しください。');
+      const token = await tokenFor(form?.get('pass'), conf);
+      if (!(await valid(token, conf))) return gate(url, 403, '合言葉が違うようです。もう一度お試しください。');
       return new Response(null, {
         status: 303,
         headers: {
           location: url.href, // 開こうとしていたページへ戻す
-          'set-cookie': `${COOKIE}=${await issue(pass)}; Path=/; Max-Age=${DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`,
+          'set-cookie': `${COOKIE}=${token}; Path=/; Max-Age=${DAYS * 86400}; HttpOnly; Secure; SameSite=Lax`,
           'cache-control': 'no-store',
         },
       });
     }
 
-    if (!(await valid(readCookie(request.headers.get('cookie')), pass))) {
+    if (!(await valid(readCookie(request.headers.get('cookie')), conf))) {
       // LINEのリンクのプレビューが出るよう、ページは200で返す。写真や検索データは401
       return gate(url, /\.\w+$/.test(url.pathname) ? 401 : 200);
     }

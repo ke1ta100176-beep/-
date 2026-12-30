@@ -29,7 +29,7 @@ Cloudflare Workers Builds が、作業用ブランチへの push のたびにサ
 
 オープンチャットの参加者だけが見られるように、`worker/` がページ、写真、検索データの手前で合言葉を確かめる。
 
-- 合言葉は Cloudflare の `yanke-recipe` の設定（Settings → Variables and Secrets）に、種類を Secret、名前を `SITE_PASSCODE` として入れる。コードには書かない
-- `SITE_PASSCODE` がない間は、誰でも見られる
+- 合言葉を変えるときは `printf %s '新しい合言葉' | node scripts/passcode.mjs` を実行し、`worker/passcode.json` をコミットする。合言葉そのものは、コードやコミットには書かない
+- `worker/passcode.json` は確かめるための値だけだが、短い合言葉は総当たりで見つけられる。リポジトリは非公開にしておく
 - 合言葉を変えると、前の合言葉で入った人も入れ直しになる。変えなければ180日は入れ直さずに済む
 - 無料プランの上限は1日10万回の読み込み。超えると、日本時間の朝9時までサイトが開かなくなる

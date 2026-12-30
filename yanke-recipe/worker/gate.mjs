@@ -1,35 +1,25 @@
-// 合言葉の確認だけをする小さな部品。合言葉そのものは Cloudflare の秘密の設定（SITE_PASSCODE）にあり、コードには書かない
+// 合言葉の確認だけをする小さな部品。
+// 合言葉そのものはどこにも書かない。passcode.json にあるのは、合っているかを確かめるための値だけ。
+// ただし短い言葉は総当たりで見つけられるので、リポジトリは非公開にしておく
 export const COOKIE = 'yanke_pass';
 export const DAYS = 180;
 
-/** 全角・半角、大文字・小文字、空白の違いは気にしない */
-export const normalize = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, '').toLowerCase();
+/** ひらがな・カタカナ、全角・半角、大文字・小文字、空白の違いは気にしない */
+export const normalize = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, '').toLowerCase()
+  .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 const enc = new TextEncoder();
-const key = (pass) => crypto.subtle.importKey('raw', enc.encode(normalize(pass)), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign', 'verify']);
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
 
-/** 通った印。合言葉から作るので、合言葉を変えると以前の印はすべて無効になる */
-export async function issue(pass, now = Date.now()) {
-  const exp = String(now + DAYS * 864e5);
-  return `${exp}.${hex(await crypto.subtle.sign('HMAC', await key(pass), enc.encode(exp)))}`;
+/** 合言葉から作る「通った印」。クッキーに入れる。合言葉を変えると、以前の印は無効になる */
+export async function tokenFor(input, { salt, iterations }) {
+  const key = await crypto.subtle.importKey('raw', enc.encode(normalize(input)), 'PBKDF2', false, ['deriveBits']);
+  return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode(salt), iterations }, key, 256));
 }
 
-export async function valid(token, pass, now = Date.now()) {
-  const m = /^(\d{1,15})\.([0-9a-f]{64})$/.exec(token ?? '');
-  if (!m || Number(m[1]) < now) return false;
-  const sig = Uint8Array.from(m[2].match(/../g), (h) => parseInt(h, 16));
-  return crypto.subtle.verify('HMAC', await key(pass), sig, enc.encode(m[1]));
-}
+export const checkFor = async (token) => hex(await crypto.subtle.digest('SHA-256', enc.encode(token)));
 
-/** 入力が合言葉と同じか。比べる時間から推測されないよう、署名どうしで比べる */
-export async function matches(input, pass) {
-  const k = await key(pass);
-  const given = normalize(input);
-  if (!given) return false;
-  const sig = await crypto.subtle.sign('HMAC', k, enc.encode(normalize(pass)));
-  return crypto.subtle.verify('HMAC', k, sig, enc.encode(given));
-}
+export const valid = async (token, { check }) => /^[0-9a-f]{64}$/.test(token ?? '') && (await checkFor(token)) === check;
 
 export function readCookie(header) {
   for (const part of (header ?? '').split(';')) {
