@@ -198,4 +198,4 @@ h1 i, h2 i { color: var(--ink); }
 .goods h3 { margin: 0; font-size: 1.05rem; }
 .goods p { margin: 2px 0 0; }
 .goods a { display: inline-block; margin-right: 20px; padding: 10px 0 4px; font-size: .9rem; }
-.goods .pr { vertical-align: 2px; }
+.goods h3 small { margin-left: 10px; font-size: .75rem; font-weight: 400; color: var(--soft); }

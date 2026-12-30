@@ -23,7 +23,7 @@ const recipesOf = (i: Item) => i.query
         return <li>
           {i.image && <img src={i.image} alt="" loading="lazy" />}
           <div>
-            <h3>{i.pr && <b class="pr">PR</b>}{i.name}</h3>
+            <h3>{i.name}{i.pr && <small>PR</small>}</h3>
             {i.detail && <p class="note">{i.detail}</p>}
             {i.why && <p>{i.why}</p>}
             {r && <a href={r.href}>{r.text}</a>}
