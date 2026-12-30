@@ -87,10 +87,10 @@ const first = popular.slice(0, 24);
 
   const u = new URLSearchParams(location.search);
   q.value = u.get('q') ?? '';
-  // 旬の月と調味料は、ほかのページから選んできたときだけ絞り込みに出す
+  // 旬の月は、ほかのページから選んできたときだけ絞り込みに出す
   const extra = document.querySelector<HTMLButtonElement>('[data-season]')!;
   const asked = u.get('cat') ?? '', month = asked.match(/^m([1-9]|1[0-2])$/)?.[1];
-  if (month || asked === 'アルペンザルツ') Object.assign(extra, { hidden: false, textContent: month ? `${month}月の旬` : 'PR 塩（アルペンザルツ）' }).dataset.cat = asked;
+  if (month) Object.assign(extra, { hidden: false, textContent: `${month}月の旬` }).dataset.cat = asked;
   else { extra.remove(); buttons.splice(buttons.indexOf(extra), 1); }
   cat = buttons.some((b) => b.dataset.cat === u.get('cat')) ? u.get('cat')! : '';
   sort.value = ['popular', 'new'].includes(u.get('sort') ?? '') ? u.get('sort')! : '';

@@ -16,7 +16,7 @@ const DRESSING = 'ドレッシング・ソース';
 
 /** 絞り込みに使う分類。旬の月は m1〜m12 */
 const tagsOf = (r: Recipe) => [...new Set([
-  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...(r.products.length ? ['アルペンザルツ'] : []), ...r.months.map((m) => `m${m}`),
+  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...r.months.map((m) => `m${m}`),
 ])];
 
 /** ブラウザに渡す検索索引。キーを短くして軽くしている */

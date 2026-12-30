@@ -2,17 +2,15 @@
 import Base from '../layouts/Base.astro';
 import data from '../../data/kitchen.json';
 import aliases from '../../data/aliases.json';
-import { index, inCategory } from '../lib/recipes';
+import { index } from '../lib/recipes';
 import { find } from '../lib/search.mjs';
 // 項目の書き方は README の「愛用品」を参照
-interface Item { name: string; detail?: string; why?: string; image?: string; link?: string; pr?: boolean; query?: string; category?: string; check?: string }
+interface Item { name: string; detail?: string; why?: string; image?: string; link?: string; pr?: boolean; query?: string; check?: string }
 const groups = data as { group: string; items: Item[] }[];
 const ads = groups.some((g) => g.items.some((i) => i.link));
-const recipesOf = (i: Item) => i.category
-  ? { href: `/recipes/?cat=${encodeURIComponent(i.category)}`, text: `この塩を使った投稿のレシピ ${inCategory(i.category).length}品` }
-  : i.query
-    ? { href: `/recipes/?q=${encodeURIComponent(i.query)}`, text: `${i.query}を使うレシピ ${find(index, { q: i.query }, aliases).length}品` }
-    : null;
+const recipesOf = (i: Item) => i.query
+  ? { href: `/recipes/?q=${encodeURIComponent(i.query)}`, text: `${i.query}を使うレシピ ${find(index, { q: i.query }, aliases).length}品` }
+  : null;
 ---
 <Base title="ヤンケの愛用品" here="/kitchen/" description="元料理人ヤンケが使っている調味料と調理器具。">
   <div class="page">

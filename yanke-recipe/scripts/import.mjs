@@ -38,7 +38,8 @@ const recipes = src.recipes.map((r) => labelPr({
   types: r.types, occasions: r.occasions, dressing: r.has_dressing, products: r.uses_products ?? [],
   seafoodFruit: r.categories.includes('魚介×旬の果物'),
   months: r.season_months,
-  search: r.search,
+  // アルペンザルツの名前は検索用の文字からも除く（data の products と pr には記録として残る）
+  search: { ...r.search, text: r.search.text.split(' ').filter((w) => !w.includes('あるぺんざるつ')).join(' ') },
 }, r.pr_brand));
 if (new Set(recipes.map((r) => r.id)).size !== recipes.length) throw new Error('IDが重複しています');
 writeFileSync(data('recipes.json'), JSON.stringify(recipes, null, 1) + '\n');
