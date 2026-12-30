@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import OpenChat from '../../components/OpenChat.astro';
 import Card from '../../components/Card.astro';
 import { recipes, inCategory } from '../../lib/recipes';
 export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
@@ -64,7 +65,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
         {r.notes.map((n) => <p class="note">{n}</p>)}
         {(missing || cut) && <p class="note">{cut ? '続きの' : ''}作り方は、Instagramの投稿でご覧ください。</p>}
       </section>
-
+      <OpenChat text="作ったら、オープンチャットで写真を見せてください。" />
     </div>
   </article>
   {related.length > 0 && <section class="shelf">

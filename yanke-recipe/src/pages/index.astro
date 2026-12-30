@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import OpenChat from '../components/OpenChat.astro';
 import Card from '../components/Card.astro';
 import { types, occasions, inCategory, popular, season } from '../lib/recipes';
 const seasons = Array.from({ length: 12 }, (_, n) => season(n + 1));
@@ -42,6 +43,13 @@ const toc = [{ en: 'Menu', name: '料理の種類', items: types }, { en: 'Occas
   <section class="shelf">
     <div class="shelf-head"><h2><i lang="en">Popular</i>人気のレシピ</h2><a href="/recipes/?sort=popular">すべて見る</a></div>
     <ul class="row">{popular.slice(0, 10).map((r) => <Card r={r} />)}</ul>
+  </section>
+
+  <section class="page about">
+    <h2><i lang="en">About</i>やんけについて</h2>
+    <p>料理の仕事を15年続けてきた、元料理人です。おもてなしごはんをInstagramで紹介しています。</p>
+    <a class="wide" href="/about/">もっと読む</a>
+    <OpenChat text="サイトの感想やリクエストは、オープンチャットでお待ちしています。" />
   </section>
 </Base>
 

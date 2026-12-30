@@ -156,9 +156,10 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 h1 i, h2 i { display: block; font: 1.7rem/1.2 var(--en); letter-spacing: .02em; }
 h1:has(i), section h2:has(i) { font-size: .9rem; }
 section > h2, .heading { border-color: var(--line); }
-header.site .word { width: 150px; }
-header.site.home { padding: 28px 20px 4px; }
-header.site.home img { width: 124px; }
+header.site:not(.home) { padding: 16px 20px 14px; }
+header.site:not(.home) img { width: 224px; }
+header.site.home { padding: 44px 20px 20px; }
+header.site.home img { width: 172px; }
 .intro-block { padding-top: 12px; }
 .intro-block h1 { font-size: 1rem; letter-spacing: .08em; }
 .intro-block form { margin-top: 18px; }
@@ -199,3 +200,14 @@ h1 i, h2 i { color: var(--ink); }
 .goods p { margin: 2px 0 0; }
 .goods a { display: inline-block; margin-right: 20px; padding: 10px 0 4px; font-size: .9rem; }
 .goods h3 small { margin-left: 10px; font-size: .75rem; font-weight: 400; color: var(--soft); }
+
+.about p { margin: 14px 0 0; }
+.about h2 { padding-bottom: 0; border: 0; }
+.about ul { margin: 14px 0 0; padding-left: 1.2em; }
+a.wide { display: grid; grid-auto-flow: column; place-content: center; place-items: center; gap: 10px; text-decoration: none; }
+.openchat { margin-top: 40px; padding: 20px; border-radius: 6px; background: var(--wash); }
+.openchat p { margin: 0; }
+.openchat .wide { margin-top: 14px; background: #fff; }
+.openchat small { color: var(--soft); }
+footer.site a { display: inline-block; padding: 10px 12px; }
+.page > h1 { margin-top: 18px; }
