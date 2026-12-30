@@ -1,6 +1,7 @@
 // 整形済みデータ（recipes_clean.json）から、サイトに要る項目だけを data/ に取り込む。
 // 使い方: node scripts/import.mjs <recipes_clean.json>
 import { readFileSync, writeFileSync } from 'node:fs';
+import { reflow } from '../src/lib/reflow.mjs';
 
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const data = (n) => new URL(`../data/${n}`, import.meta.url);
@@ -34,7 +35,7 @@ const recipes = src.recipes.map((r) => labelPr({
     name: g.name,
     items: g.items.map((i) => (i.type === 'note' ? { note: i.text } : { name: i.name, amount: i.amount, parts: i.amount_parts })),
   })),
-  steps: r.steps, notes: r.cooking_notes, review: r.needs_review,
+  steps: r.steps.map((s) => ({ ...s, text: reflow(s.text) })), notes: r.cooking_notes, review: r.needs_review,
   types: r.types, occasions: r.occasions, dressing: r.has_dressing, products: r.uses_products ?? [],
   seafoodFruit: r.categories.includes('魚介×旬の果物'),
   months: r.season_months,
