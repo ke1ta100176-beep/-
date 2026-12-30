@@ -28,7 +28,7 @@ export type Row = (typeof index)[number];
 export const popular = [...index].sort((a, b) => b.l - a.l);
 export const inCategory = (c: string) => popular.filter((r) => r.c.includes(c));
 
-// もくじの並び。データにない分類は出さず、ここにない分類は後ろに足す
+// トップの並び。データにない分類は出さず、ここにない分類は後ろに足す
 const order = (want: string[], have: string[]) => {
   const all = [...new Set(have)];
   return [...want.filter((x) => all.includes(x)), ...all.filter((x) => !want.includes(x))];

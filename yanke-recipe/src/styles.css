@@ -1,19 +1,20 @@
+@font-face { font-family: Cardo; src: url("/fonts/cardo.woff2") format("woff2"); font-display: swap; }
 :root {
-  --paper: #f6f1e7; --ink: #2b2620; --soft: #6f6558; --line: #ddd3c2; --accent: #3b5a6e;
-  --mincho: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", serif;
+  --paper: #fff; --ink: #22262a; --soft: #6a7178; --line: #e6e8ea; --wash: #f4f5f6; --accent: #3b5a6e;
+  --en: Cardo, Georgia, serif;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.8 "Hiragino Sans", "Noto Sans JP", "Noto Sans CJK JP", sans-serif; -webkit-text-size-adjust: 100%; }
 a { color: inherit; }
 img { display: block; width: 100%; height: auto; background: var(--line); }
-h1, h2, h3 { font-family: var(--mincho); font-weight: 600; line-height: 1.5; margin: 0; }
+h1, h2, h3 { font-weight: 500; line-height: 1.5; margin: 0; }
 button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 [hidden] { display: none !important; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .pr { display: inline-block; padding: 0 .5em; margin-right: .6em; border: 1px solid var(--soft); font-size: .75rem; font-weight: 400; line-height: 1.6; }
 
-header.site { padding: 12px 20px; font: 600 1.15rem var(--mincho); letter-spacing: .1em; }
+header.site { padding: 12px 20px; font: 500 1.15rem sans-serif; letter-spacing: .1em; }
 header.site a { display: flex; justify-content: center; align-items: center; gap: 10px; text-decoration: none; }
 header.site img { width: 40px; background: none; }
 header.site.home { padding: 32px 20px 8px; }
@@ -89,7 +90,7 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 #cook .stage p { margin: 0; font-size: 1.5rem; line-height: 1.85; }
 #cook[data-size="1"] .stage p { font-size: 1.85rem; line-height: 1.7; }
 #cook[data-size="2"] .stage p { font-size: 2.3rem; line-height: 1.6; }
-#cook .stage .no { display: block; font: 600 2.2rem/1.4 var(--mincho); color: var(--accent); }
+#cook .stage .no { display: block; font: 2.4rem/1.4 var(--en); color: var(--accent); }
 #cook-ing { white-space: pre-line; font-size: 1.15rem; line-height: 2; }
 #cook footer { padding: 12px 20px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
 #cook footer div { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; }
@@ -99,7 +100,7 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 .steps { list-style: none; margin: 0; padding: 0; }
 .steps li { display: grid; grid-template-columns: 2em 1fr; margin-top: 20px; }
 .steps li.head { display: block; }
-.steps .no { font: 600 1.2rem/1.6 var(--mincho); color: var(--accent); }
+.steps .no { font: 1.4rem/1.35 var(--en); color: var(--accent); }
 .steps p { margin: 0; white-space: pre-line; font-size: 1.06rem; }
 .steps li.line { border-top: 1px solid var(--line); }
 .ing .memo, .note { color: var(--soft); font-size: .9rem; }
@@ -133,7 +134,7 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
 .toc li > * { display: flex; align-items: center; gap: 16px; min-height: 56px; text-decoration: none; }
 .toc li:has(img) > a { padding: 8px 0; }
 .toc img { flex: none; width: 76px; height: 76px; object-fit: cover; object-position: 50% 35%; }
-.toc b { flex: 1; font: 600 1.12rem/1.5 var(--mincho); }
+.toc b { flex: 1; font-weight: 500; }
 .toc .pr { font-family: sans-serif; font-style: normal; vertical-align: 2px; }
 .toc span { color: var(--soft); }
 
@@ -150,3 +151,43 @@ section h3 { margin-top: 22px; font-size: 1.05rem; color: var(--accent); }
   .hero { position: sticky; top: 0; }
   .toc:has(img) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
 }
+
+/* 欧文の小見出し。日本語の見出しの上に置く */
+h1 i, h2 i { display: block; font: 1.7rem/1.2 var(--en); letter-spacing: .02em; }
+h1:has(i), section h2:has(i) { font-size: .9rem; }
+section > h2, .heading { border-color: var(--line); }
+header.site .word { width: 150px; }
+header.site.home { padding: 28px 20px 4px; }
+header.site.home img { width: 124px; }
+.intro-block { padding-top: 12px; }
+.intro-block h1 { font-size: 1rem; letter-spacing: .08em; }
+.intro-block form { margin-top: 18px; }
+#q { border: 0; border-radius: 6px; background: var(--wash); }
+.intro-block #q { border-radius: 6px 0 0 6px; }
+.intro-block button { border-radius: 0 6px 6px 0; }
+.movie, .wide, .more, #cook button { border-radius: 6px; }
+.wide:not(.fill), .more { border-color: var(--line); }
+section h3, .steps .no { color: var(--ink); }
+.recipe h1 { font-size: 1.5rem; }
+.cards h2 { font-size: 1.1rem; }
+.heart { width: 44px; height: 44px; }
+/* 先頭の1品を画面の幅いっぱいに見せる */
+.lead li:first-child { flex-basis: min(calc(100vw - 40px), 420px); }
+.lead li:not(:first-child) { align-self: end; }
+.row a img, .tiles img { border-radius: 6px; }
+.tiles { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 12px; }
+.tiles a { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 8px; text-decoration: none; }
+.tiles img { grid-column: 1 / -1; aspect-ratio: 1; object-fit: cover; object-position: 50% 60%; margin-bottom: 8px; }
+.tiles b { font-weight: 500; font-size: .95rem; line-height: 1.5; }
+.tiles span { color: var(--soft); font-size: .85rem; }
+.shelf-head h2:has(i), .page h2:has(i), .heading h2:has(i), section > h2:has(i), .page h1:has(i) { font-size: .9rem; color: var(--soft); }
+h1 i, h2 i { color: var(--ink); }
+.tiles a { display: block; }
+.tiles b, .tiles span { display: block; }
+.tiles li:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+.tiles li:first-child:nth-last-child(odd) img { aspect-ratio: 16 / 10; }
+@media (min-width: 640px) {
+  .tiles li:first-child:nth-last-child(odd) { grid-column: auto; }
+  .tiles li:first-child:nth-last-child(odd) img { aspect-ratio: 1; }
+}
+@media (min-width: 640px) { .lead li:first-child { flex-basis: 250px; } .lead li:not(:first-child) { align-self: auto; } }

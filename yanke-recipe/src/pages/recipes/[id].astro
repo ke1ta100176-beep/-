@@ -31,7 +31,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
 
       <section id="ingredients">
         <div class="heading">
-          <h2>材料</h2>
+          <h2><i lang="en">Ingredients</i>材料</h2>
           {scalable && <div class="scale" role="group" aria-label="分量の倍率">
             {[1, 2, 3].map((k) => <button type="button" data-k={k} aria-pressed={k === 1 ? "true" : "false"}>{k}倍</button>)}
           </div>}
@@ -53,7 +53,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
       </section>
 
       <section>
-        <h2>作り方</h2>
+        <h2><i lang="en">Method</i>作り方</h2>
         {!missing && <button class="wide fill" id="cook-open" type="button">調理モードで見る</button>}
         {!missing && <ol class="steps">{r.steps.map((s, n) => <>
           {s.section !== (r.steps[n - 1]?.section ?? null) && (s.section
@@ -68,7 +68,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
     </div>
   </article>
   {related.length > 0 && <section class="shelf">
-    <div class="shelf-head"><h2>ほかの{kind}</h2><a href={`/recipes/?cat=${encodeURIComponent(kind)}`}>すべて見る</a></div>
+    <div class="shelf-head"><h2><i lang="en">More</i>ほかの{kind}</h2><a href={`/recipes/?cat=${encodeURIComponent(kind)}`}>すべて見る</a></div>
     <ul class="row">{related.map((x) => <Card r={x} />)}</ul>
   </section>}
 

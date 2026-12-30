@@ -12,7 +12,7 @@ const name = title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />{/* 公開が決まるまで検索エンジンに載せない */}
-    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="description" content={description} />
     <title>{name}</title>
     <link rel="icon" type="image/png" href="/favicon.png" />
@@ -30,17 +30,17 @@ const name = title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳
   <body>
     <header class:list={['site', { home }]}>
       {home
-        ? <img src="/brand/logo-navy.webp" alt="やんけ RECIPE" width="480" height="544" />
-        : <a href="/"><img src="/brand/mark-navy.webp" alt="" width="144" height="144" />ヤンケレシピ帳</a>}
+        ? <img src="/brand/logo-navy.webp" alt="やんけ RECIPE BOOK" width="480" height="544" />
+        : <a href="/"><img src="/brand/mark-navy.webp" alt="" width="144" height="144" /><img class="word" src="/brand/word-navy.webp" alt="ヤンケレシピ帳" width="480" height="38" /></a>}
     </header>
     <main><slot /></main>
     <p id="toast" role="status"></p>
     <footer class="site">
-      <img src="/brand/logo-white.webp" alt="やんけ RECIPE" width="480" height="544" loading="lazy" />
+      <img src="/brand/logo-white.webp" alt="やんけ RECIPE BOOK" width="480" height="544" loading="lazy" />
       <a href="https://www.instagram.com/yanke_recipe/" target="_blank" rel="noopener">@yanke_recipe</a>
     </footer>
     <nav class="tabs" aria-label="メニュー">
-      {[['/', 'もくじ'], ['/recipes/', 'さがす'], ['/recipes/?cat=fav', 'お気に入り'], ['/kitchen/', '台所']].map(([href, name]) => (
+      {[['/', 'ホーム'], ['/recipes/', 'レシピ'], ['/recipes/?cat=fav', 'お気に入り'], ['/kitchen/', '愛用品']].map(([href, name]) => (
         <a href={href} aria-current={here === href ? 'page' : undefined}>{name}</a>
       ))}
     </nav>

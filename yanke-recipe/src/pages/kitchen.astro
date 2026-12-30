@@ -6,9 +6,9 @@ import { index, inCategory } from '../lib/recipes';
 import { find } from '../lib/search.mjs';
 const count = (q: string) => find(index, { q }, aliases).length;
 ---
-<Base title="ヤンケの台所" here="/kitchen/" description="レシピによく出てくる調味料とハーブ。">
+<Base title="ヤンケの愛用品" here="/kitchen/" description="レシピによく出てくる調味料とハーブ。">
   <div class="page">
-    <h1>ヤンケの台所</h1>
+    <h1><i lang="en">Pantry</i>ヤンケの愛用品</h1>
     <p>レシピによく出てくる調味料とハーブです。名前を押すと、それを使うレシピを見られます。</p>
     {groups.map((g) => <section>
       <h2>{g.group}</h2>

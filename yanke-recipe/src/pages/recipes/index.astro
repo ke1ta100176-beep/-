@@ -65,7 +65,7 @@ const first = popular.slice(0, 24);
     more.hidden = hits.length <= shown;
     none.hidden = hits.length > 0;
     none.textContent = onlySaved && !saved.length ? 'まだお気に入りがありません。写真の右上のハートを押すと、ここに集まります。' : '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
-    document.querySelectorAll('.tabs a').forEach((a, n) => { // 下のメニューの「さがす」と「お気に入り」
+    document.querySelectorAll('.tabs a').forEach((a, n) => { // 下のメニューの「レシピ」と「お気に入り」
       if (n === (onlySaved ? 2 : 1)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));

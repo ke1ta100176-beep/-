@@ -4,7 +4,7 @@ import sharp from 'sharp';
 
 const root = new URL('../', import.meta.url).pathname;
 const src = (c) => `${root}brand/logo-${c}.png`;
-const PAPER = '#f6f1e7', NAVY = '#3b5a6e';
+const PAPER = '#ffffff', NAVY = '#3b5a6e';
 // 丸い印だけを切り出す（元画像の左上）
 const mark = (c) => sharp(src(c)).extract({ left: 0, top: 0, width: 370, height: 370 }).png().toBuffer();
 
@@ -12,6 +12,8 @@ for (const c of ['navy', 'white']) {
   await sharp(src(c)).resize({ width: 480 }).webp({ lossless: true }).toFile(`${root}public/brand/logo-${c}.webp`);
   await sharp(await mark(c)).resize(144).webp({ lossless: true }).toFile(`${root}public/brand/mark-${c}.webp`);
 }
+// 見出し用に「RECIPE BOOK」の文字だけを切り出す
+await sharp(await sharp(src('navy')).extract({ left: 0, top: 856, width: 825, height: 79 }).png().toBuffer()).trim().resize({ width: 480 }).webp({ lossless: true }).toFile(`${root}public/brand/word-navy.webp`);
 const icon = async (size, inner, bg, c, file) => sharp({ create: { width: size, height: size, channels: 4, background: bg } })
   .composite([{ input: await sharp(await mark(c)).resize(Math.round(size * inner)).toBuffer() }]).png().toFile(`${root}public/${file}`);
 await icon(64, 1, { r: 0, g: 0, b: 0, alpha: 0 }, 'navy', 'favicon.png');
