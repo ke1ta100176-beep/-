@@ -1,0 +1,39 @@
+// 整形済みデータ（recipes_clean.json）から、サイトに要る項目だけを data/ に取り込む。
+// 使い方: node scripts/import.mjs <recipes_clean.json>
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
+const data = (n) => new URL(`../data/${n}`, import.meta.url);
+const src = read(process.argv[2]);
+const covers = read(data('titles-from-covers.json')); // 表紙写真に入っている料理名（本人の確認待ち）
+
+// 紹介文から、分量などの項目と毎回の決まり文句を除く
+const JUNK = /分量|時間|難易度|レシピはこちら|作り方はこちら|どんなコメント|お家で本格レシピ|コメント欄|コメントして|^[①-⑳]|^【.*】$|^[ー—\-\s]+$/;
+// 宣伝や期限切れのクーポンを含む長い文は載せず、短い紹介だけを使う
+const PROMO = /@|%|円|クーポン|キャンペーン|フォロワー|保存して|https?:|\.com|「.*」$|『|美味しそう！と思った/;
+const lines = (s) => (s ?? '').split(/[\n\u2028]/).map((l) => l.trim()).filter((l) => l && !JUNK.test(l)).join('\n');
+const tidyIntro = (s, title) => {
+  const t = lines(s);
+  return t.length <= 140 && !PROMO.test(t) && !title.includes(t) && !t.includes(title) ? t : '';
+};
+
+const recipes = src.recipes.map((r) => ({
+  id: r.id,
+  photo: r.image.match(/(\d{3})_/)[1],
+  title: covers[r.id] ?? r.title,
+  titleCheck: r.id in covers || ['candidate', 'unextracted'].includes(r.title_status),
+  date: r.date, likes: r.likes, pr: r.is_pr, url: r.instagram_url,
+  intro: tidyIntro(r.intro, covers[r.id] ?? r.title),
+  servings: r.servings, time: r.time, difficulty: r.difficulty,
+  ingredients: r.ingredient_groups.map((g) => ({
+    name: g.name,
+    items: g.items.map((i) => (i.type === 'note' ? { note: i.text } : { name: i.name, amount: i.amount, parts: i.amount_parts })),
+  })),
+  steps: r.steps, notes: r.cooking_notes, review: r.needs_review,
+  categories: r.categories,
+  search: r.search,
+}));
+if (new Set(recipes.map((r) => r.id)).size !== recipes.length) throw new Error('IDが重複しています');
+writeFileSync(data('recipes.json'), JSON.stringify(recipes, null, 1) + '\n');
+writeFileSync(data('aliases.json'), JSON.stringify(src.ingredient_aliases, null, 1) + '\n');
+console.log(recipes.length, '件 / 料理名の確認待ち', recipes.filter((r) => r.titleCheck).length);

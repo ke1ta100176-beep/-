@@ -1,0 +1,20 @@
+---
+import '../styles.css';
+const { title, description = '元料理人ヤンケのおもてなしレシピを、食材や料理名から探せます。' } = Astro.props;
+---
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />{/* 公開が決まるまで検索エンジンに載せない */}
+    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="description" content={description} />
+    <title>{title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳'}</title>
+  </head>
+  <body>
+    <header class="site"><a href="/recipes/">ヤンケレシピ帳</a></header>
+    <main><slot /></main>
+    <footer class="site">© @yanke_recipe</footer>
+  </body>
+</html>

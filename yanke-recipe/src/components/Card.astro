@@ -1,0 +1,9 @@
+---
+// ブラウザ側の card()（pages/recipes/index.astro）と同じ形にそろえること
+const { r, eager = false } = Astro.props;
+---
+<li><a href={`/recipes/${r.i}/`}>
+  <img src={`/photos/${r.p}-s.webp`} alt="" width="440" height="550" loading={eager ? 'eager' : 'lazy'} />
+  <h2>{r.t}</h2>
+  <p>{r.a ? <b class="pr">PR</b> : null}{r.m}</p>
+</a></li>

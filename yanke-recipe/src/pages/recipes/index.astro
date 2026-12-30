@@ -1,0 +1,82 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { index, categories } from '../../lib/recipes';
+const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
+---
+<Base title="レシピをさがす">
+  <h1 class="visually-hidden">レシピをさがす</h1>
+  <form id="search" role="search">
+    <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名　例：ホタテ みかん" aria-label="食材や料理名で検索" />
+    <div class="cats" role="group" aria-label="カテゴリ">
+      <button type="button" data-cat="" aria-pressed="true">すべて</button>
+      {categories.map((c) => <button type="button" data-cat={c} aria-pressed="false">{c}</button>)}
+    </div>
+    <div class="bar">
+      <p id="count" aria-live="polite">{index.length}品</p>
+      <select id="sort" aria-label="並び替え">
+        <option value="">おすすめ順</option>
+        <option value="popular">人気順</option>
+        <option value="new">新着順</option>
+      </select>
+    </div>
+  </form>
+  <ul id="list" class="cards">{first.map((r, n) => <Card r={r} eager={n < 2} />)}</ul>
+  <p id="none" hidden></p>
+  <button id="more" class="more" type="button">もっと見る</button>
+</Base>
+
+<script>
+  import { find } from '../../lib/search.mjs';
+  type Row = { i: string; p: string; t: string; m: string; a: number };
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const q = $<HTMLInputElement>('q'), sort = $<HTMLSelectElement>('sort'), list = $('list'), more = $('more'), none = $('none');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-cat]')];
+  const PAGE = 24;
+  let shown = PAGE, cat = '';
+  const data = fetch('/search.json').then((r) => r.json());
+
+  function card(r: Row) {
+    const li = document.createElement('li'), a = document.createElement('a'), img = document.createElement('img');
+    const h = document.createElement('h2'), p = document.createElement('p');
+    a.href = `/recipes/${r.i}/`;
+    Object.assign(img, { src: `/photos/${r.p}-s.webp`, alt: '', width: 440, height: 550, loading: 'lazy' });
+    h.textContent = r.t;
+    if (r.a) { const b = document.createElement('b'); b.className = 'pr'; b.textContent = 'PR'; p.append(b); }
+    p.append(r.m);
+    a.append(img, h, p); li.append(a);
+    return li;
+  }
+
+  async function render() {
+    const { index, aliases } = await data;
+    const hits: Row[] = find(index, { q: q.value, cat, sort: sort.value }, aliases);
+    list.replaceChildren(...hits.slice(0, shown).map(card));
+    $('count').textContent = `${hits.length}品`;
+    more.hidden = hits.length <= shown;
+    none.hidden = hits.length > 0;
+    none.textContent = '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+    // 詳細から戻ったときに同じ結果へ戻れるよう、条件と表示件数をURLに残す
+    const u = new URLSearchParams();
+    if (q.value.trim()) u.set('q', q.value.trim());
+    if (cat) u.set('cat', cat);
+    if (sort.value) u.set('sort', sort.value);
+    if (shown > PAGE) u.set('n', String(shown));
+    history.replaceState(null, '', u.size ? `?${u}` : location.pathname);
+  }
+  const fresh = () => { shown = PAGE; render(); };
+
+  q.addEventListener('input', fresh);
+  sort.addEventListener('change', fresh);
+  buttons.forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat ?? ''; fresh(); }));
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+  $('search').addEventListener('submit', (e) => { e.preventDefault(); q.blur(); });
+
+  const u = new URLSearchParams(location.search);
+  q.value = u.get('q') ?? '';
+  cat = buttons.some((b) => b.dataset.cat === u.get('cat')) ? u.get('cat')! : '';
+  sort.value = ['popular', 'new'].includes(u.get('sort') ?? '') ? u.get('sort')! : '';
+  shown = Math.min(Math.max(Number(u.get('n')) || PAGE, PAGE), 1000);
+  if (u.size) render();
+</script>

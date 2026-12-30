@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import { recipes } from '../../lib/recipes';
+export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
+const { r } = Astro.props;
+const missing = r.steps.length === 0, cut = r.review.includes('steps_cut');
+const facts = [
+  ['分量', r.servings],
+  ['時間', r.time],
+  ['難易度', r.difficulty ? '★'.repeat(r.difficulty) + '☆'.repeat(5 - r.difficulty) : ''],
+].filter(([, v]) => v);
+---
+<Base title={r.title} description={`${r.title}の材料と作り方。`}>
+  <article class="recipe">
+    <img class="hero" src={`/photos/${r.photo}-l.webp`} alt={r.title} width="800" height="1000" />
+    <div class="body">
+      {r.pr && <p><b class="pr">PR</b> 企業の提供を受けた投稿のレシピです</p>}
+      <h1>{r.title}</h1>
+      {r.intro && <p class="intro">{r.intro}</p>}
+      {facts.length > 0 && <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+
+      <section>
+        <h2>材料</h2>
+        {r.ingredients.map((g) => <>
+          {g.name && <h3>{g.name}</h3>}
+          <ul class="ing">{g.items.map((i) => 'note' in i
+            ? <li class="memo">{i.note}</li>
+            : <li><span>{i.name}</span><span>{i.amount}</span></li>)}</ul>
+        </>)}
+      </section>
+
+      <section>
+        <h2>作り方</h2>
+        {r.steps.length > 0 && <ol class="steps">{r.steps.map((s, n) => <>
+          {s.section !== (r.steps[n - 1]?.section ?? null) && (s.section
+            ? <li class="head"><h3>{s.section}</h3></li>
+            : <li class="head line" />)}
+          <li><span class="no">{s.label}</span><p>{s.text}</p></li>
+        </>)}</ol>}
+        {r.notes.map((n) => <p class="note">{n}</p>)}
+        {(missing || cut) && <p class="note">{cut ? '続きの' : ''}作り方は、Instagramの投稿でご覧ください。</p>}
+      </section>
+
+      <a class="insta" href={r.url} target="_blank" rel="noopener">Instagramで動画を見る</a>
+      <p><a href="/recipes/">ほかのレシピをさがす</a></p>
+    </div>
+  </article>
+</Base>
