@@ -202,6 +202,7 @@ h1 i, h2 i { color: var(--ink); }
 .goods h3 small { margin-left: 10px; font-size: .75rem; font-weight: 400; color: var(--soft); }
 
 .about p { margin: 14px 0 0; }
+.letter img { display: block; width: 132px; height: 132px; margin: 0 auto 24px; border-radius: 50%; }
 .letter p { margin-top: 22px; line-height: 2; }
 .letter .sign { text-align: right; }
 .about h2 { padding-bottom: 0; border: 0; }
