@@ -1,4 +1,5 @@
 import raw from '../../data/recipes.json';
+import coverNames from '../../data/cover-names.json'; // 表紙写真の料理名のうち、データの料理名と言葉が違うもの
 
 type Item = { note: string } | { name: string; amount: string | null; parts: unknown };
 export interface Recipe {
@@ -22,7 +23,7 @@ const tagsOf = (r: Recipe) => [...new Set([
 /** ブラウザに渡す検索索引。キーを短くして軽くしている */
 export const index = recipes.map((r) => ({
   i: r.id, p: r.photo, t: r.title, d: r.date, l: r.likes, m: r.time ?? '', a: r.prLabel ? 1 : 0, c: tagsOf(r),
-  tk: r.search.title_keys, ik: r.search.ingredient_keys, x: r.search.text,
+  n: (coverNames as Record<string, string>)[r.id], tk: r.search.title_keys, ik: r.search.ingredient_keys, x: r.search.text,
 }));
 export type Row = (typeof index)[number];
 export const popular = [...index].sort((a, b) => b.l - a.l);

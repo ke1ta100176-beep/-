@@ -23,13 +23,13 @@ const first = popular.slice(0, 24);
       </select>
     </div>
   </form>
-  <ul id="list" class="cards">{first.map((r, n) => <Card r={r} eager={n < 2} />)}</ul>
   <p id="none" hidden></p>
+  <ul id="list" class="cards">{first.map((r, n) => <Card r={r} eager={n < 2} />)}</ul>
   <button id="more" class="more" type="button">もっと見る</button>
 </Base>
 
 <script>
-  import { find } from '../../lib/search.mjs';
+  import { find, near } from '../../lib/search.mjs';
   import { favorites, listenHearts, paintHearts } from '../../lib/favorites';
   type Row = { i: string; p: string; t: string; m: string; a: number };
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -59,12 +59,25 @@ const first = popular.slice(0, 24);
     const saved = favorites(), onlySaved = cat === 'fav';
     const pool = onlySaved ? index.filter((r: Row) => saved.includes(r.i)) : index;
     const hits: Row[] = find(pool, { q: q.value, cat: onlySaved ? '' : cat, sort: sort.value }, aliases);
-    list.replaceChildren(...hits.slice(0, shown).map(card));
+    // 0品のときは、ほかのカテゴリの料理か、近い料理を代わりに見せる
+    let instead: Row[] = [], message = '';
+    if (!hits.length && q.value.trim()) {
+      const word = q.value.trim();
+      const elsewhere: Row[] = cat ? find(index, { q: word }, aliases) : [];
+      instead = (elsewhere.length ? elsewhere : near(index, word, aliases)).slice(0, 8);
+      if (elsewhere.length) message = `「${word}」は、${onlySaved ? 'お気に入り' : 'このカテゴリ'}の中にありませんでした。ほかの料理から見つかったものです。`;
+      else if (instead.length) message = `「${word}」は見つかりませんでした。近い料理です。`;
+      else {
+        instead = find(index, { sort: 'popular' }, aliases).slice(0, 8);
+        message = `「${word}」は見つかりませんでした。人気の料理です。`;
+      }
+    } else if (!hits.length) message = 'まだお気に入りがありません。写真の右上のハートを押すと、ここに集まります。';
+    list.replaceChildren(...(hits.length ? hits.slice(0, shown) : instead).map(card));
     paintHearts(list);
     $('count').textContent = `${hits.length}品`;
     more.hidden = hits.length <= shown;
     none.hidden = hits.length > 0;
-    none.textContent = onlySaved && !saved.length ? 'まだお気に入りがありません。写真の右上のハートを押すと、ここに集まります。' : '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
+    none.textContent = message;
     document.querySelectorAll('.tabs a').forEach((a, n) => { // 下のメニューの「レシピ」と「お気に入り」
       if (n === (onlySaved ? 2 : 1)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
