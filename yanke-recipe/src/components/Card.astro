@@ -6,4 +6,5 @@ const { r, eager = false } = Astro.props;
   <img src={`/photos/${r.p}-s.webp`} alt="" width="440" height="550" loading={eager ? 'eager' : 'lazy'} />
   <h2>{r.t}</h2>
   <p>{r.a ? <b class="pr">PR</b> : null}{r.m}</p>
-</a></li>
+</a>
+<button class="heart" type="button" data-fav={r.i} aria-pressed="false" aria-label={`${r.t}をお気に入りに入れる`}></button></li>

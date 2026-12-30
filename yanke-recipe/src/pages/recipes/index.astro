@@ -10,6 +10,7 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
     <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名　例：ホタテ みかん" aria-label="食材や料理名で検索" />
     <div class="cats" role="group" aria-label="カテゴリ">
       <button type="button" data-cat="" aria-pressed="true">すべて</button>
+      <button type="button" data-cat="fav" aria-pressed="false">お気に入り</button>
       {categories.map((c) => <button type="button" data-cat={c} aria-pressed="false">{c}</button>)}
     </div>
     <div class="bar">
@@ -28,6 +29,7 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
 
 <script>
   import { find } from '../../lib/search.mjs';
+  import { favorites, listenHearts, paintHearts } from '../../lib/favorites';
   type Row = { i: string; p: string; t: string; m: string; a: number };
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const q = $<HTMLInputElement>('q'), sort = $<HTMLSelectElement>('sort'), list = $('list'), more = $('more'), none = $('none');
@@ -44,18 +46,24 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
     h.textContent = r.t;
     if (r.a) { const b = document.createElement('b'); b.className = 'pr'; b.textContent = 'PR'; p.append(b); }
     p.append(r.m);
-    a.append(img, h, p); li.append(a);
+    const heart = document.createElement('button');
+    heart.type = 'button'; heart.className = 'heart'; heart.dataset.fav = r.i;
+    heart.setAttribute('aria-label', `${r.t}をお気に入りに入れる`);
+    a.append(img, h, p); li.append(a, heart);
     return li;
   }
 
   async function render() {
     const { index, aliases } = await data;
-    const hits: Row[] = find(index, { q: q.value, cat, sort: sort.value }, aliases);
+    const saved = favorites(), onlySaved = cat === 'fav';
+    const pool = onlySaved ? index.filter((r: Row) => saved.includes(r.i)) : index;
+    const hits: Row[] = find(pool, { q: q.value, cat: onlySaved ? '' : cat, sort: sort.value }, aliases);
     list.replaceChildren(...hits.slice(0, shown).map(card));
+    paintHearts(list);
     $('count').textContent = `${hits.length}品`;
     more.hidden = hits.length <= shown;
     none.hidden = hits.length > 0;
-    none.textContent = '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
+    none.textContent = onlySaved && !saved.length ? 'まだお気に入りがありません。写真の右上のハートを押すと、ここに集まります。' : '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
     // 詳細から戻ったときに同じ結果へ戻れるよう、条件と表示件数をURLに残す
     const u = new URLSearchParams();
@@ -79,4 +87,5 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
   sort.value = ['popular', 'new'].includes(u.get('sort') ?? '') ? u.get('sort')! : '';
   shown = Math.min(Math.max(Number(u.get('n')) || PAGE, PAGE), 1000);
   if (u.size) render();
+  listenHearts(() => { if (cat === 'fav') render(); });
 </script>

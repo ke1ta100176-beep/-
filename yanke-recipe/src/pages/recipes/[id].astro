@@ -9,29 +9,49 @@ const facts = [
   ['時間', r.time],
   ['難易度', r.difficulty ? '★'.repeat(r.difficulty) + '☆'.repeat(5 - r.difficulty) : ''],
 ].filter(([, v]) => v);
+const scalable = r.ingredients.some((g) => g.items.some((i) => 'name' in i && i.parts));
+// 調理モードは大きな文字で折り返すので、原文の改行を区切りの空白に置き換える
+const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n/g, '　');
 ---
 <Base title={r.title} description={`${r.title}の材料と作り方。`}>
-  <article class="recipe">
+  <article class="recipe" data-id={r.id} data-title={r.title} data-servings={r.servings ?? ''}>
     <img class="hero" src={`/photos/${r.photo}-l.webp`} alt={r.title} width="800" height="1000" />
     <div class="body">
       {r.pr && <p><b class="pr">PR</b> 企業の提供を受けた投稿のレシピです</p>}
-      <h1>{r.title}</h1>
+      <div class="title">
+        <h1>{r.title}</h1>
+        <button class="heart" type="button" data-fav={r.id} aria-pressed="false" aria-label="お気に入り"></button>
+      </div>
       {r.intro && <p class="intro">{r.intro}</p>}
-      {facts.length > 0 && <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+      {facts.length > 0 && <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd data-fact={k}>{v}</dd></div>)}</dl>}
 
-      <section>
-        <h2>材料</h2>
+      <section id="ingredients">
+        <div class="heading">
+          <h2>材料</h2>
+          {scalable && <div class="scale" role="group" aria-label="分量の倍率">
+            {[1, 2, 3].map((k) => <button type="button" data-k={k} aria-pressed={k === 1 ? "true" : "false"}>{k}倍</button>)}
+          </div>}
+        </div>
+        <p class="note" id="scale-note" hidden>「適量」と、作り方の中の分量や時間は、もとのままです。</p>
         {r.ingredients.map((g) => <>
           {g.name && <h3>{g.name}</h3>}
-          <ul class="ing">{g.items.map((i) => 'note' in i
+          <ul class="ing" data-group={g.name ?? ''}>{g.items.map((i) => 'note' in i
             ? <li class="memo">{i.note}</li>
-            : <li><span>{i.name}</span><span>{i.amount}</span></li>)}</ul>
+            : <li><label>
+                <input type="checkbox" />
+                <span class="name">{i.name}</span>
+                <span class="amount" data-amount={i.amount ?? ''} data-parts={i.parts ? JSON.stringify(i.parts) : undefined}>{i.amount}</span>
+              </label></li>)}</ul>
         </>)}
+        <button class="wide" id="copy" type="button">買い物リストをコピー</button>
+        <p class="note">家にあるものにチェックを入れると、残りだけをコピーします。</p>
+        <textarea id="copy-text" readonly hidden rows="8" aria-label="買い物リスト"></textarea>
       </section>
 
       <section>
         <h2>作り方</h2>
-        {r.steps.length > 0 && <ol class="steps">{r.steps.map((s, n) => <>
+        {!missing && <button class="wide fill" id="cook-open" type="button">調理モードで見る</button>}
+        {!missing && <ol class="steps">{r.steps.map((s, n) => <>
           {s.section !== (r.steps[n - 1]?.section ?? null) && (s.section
             ? <li class="head"><h3>{s.section}</h3></li>
             : <li class="head line" />)}
@@ -45,4 +65,151 @@ const facts = [
       <p><a href="/recipes/">ほかのレシピをさがす</a></p>
     </div>
   </article>
+
+  {!missing && <dialog id="cook" aria-label="調理モード">
+    <header>
+      <button type="button" id="cook-close">閉じる</button>
+      <span id="cook-pos" aria-live="polite"></span>
+      <button type="button" id="cook-size" aria-label="文字の大きさを変える">文字<b>大</b></button>
+    </header>
+    <div class="stage" tabindex="-1">
+      {r.steps.map((s) => <div class="step" hidden>
+        {s.section && <h3>{s.section}</h3>}
+        <p><span class="no">{s.label}</span>{flow(s.text)}</p>
+      </div>)}
+      {cut && <div class="step" hidden><p>続きの作り方は、Instagramの投稿でご覧ください。</p></div>}
+      <div id="cook-ing" hidden></div>
+    </div>
+    <footer>
+      <button type="button" id="cook-list" aria-expanded="false">材料を見る</button>
+      <div>
+        <button type="button" id="cook-prev">戻る</button>
+        <button type="button" id="cook-next" class="fill">次へ</button>
+      </div>
+    </footer>
+  </dialog>}
 </Base>
+
+<script>
+  import { scaleAmount, scaleServings } from '../../lib/amount.mjs';
+  import { listenHearts, toast } from '../../lib/favorites';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
+  const recipe = document.querySelector<HTMLElement>('.recipe')!;
+  listenHearts();
+
+  // --- 分量の倍率 ---
+  let k = 1;
+  const scaleButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-k]')];
+  const servings = document.querySelector<HTMLElement>('[data-fact="分量"]');
+  function rescale(to: number) {
+    k = to;
+    scaleButtons.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.k) === k)));
+    document.querySelectorAll<HTMLElement>('.amount').forEach((a) => {
+      const { amount = '', parts } = a.dataset;
+      a.textContent = scaleAmount(amount, parts ? JSON.parse(parts) : null, k);
+      // 「1枚(約300g)」のように計算できない数字は、倍にしていないことを示す
+      if (k > 1 && !parts && /[0-9０-９]/.test(amount)) a.textContent += '（もとの分量）';
+    });
+    if (servings) servings.textContent = scaleServings(recipe.dataset.servings, k);
+    $('scale-note')!.hidden = k === 1;
+  }
+  scaleButtons.forEach((b) => b.addEventListener('click', () => rescale(Number(b.dataset.k))));
+
+  // --- 材料チェック（読み込み直しても残り、タブを閉じると消える）---
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('.ing input')];
+  const KEY = `yanke:check:${recipe.dataset.id}`;
+  try { (JSON.parse(sessionStorage.getItem(KEY) ?? '[]') as number[]).forEach((n) => { if (boxes[n]) boxes[n].checked = true; }); } catch {}
+  $('ingredients')!.addEventListener('change', () => {
+    try { sessionStorage.setItem(KEY, JSON.stringify(boxes.flatMap((b, n) => (b.checked ? [n] : [])))); } catch {}
+  });
+
+  /** 材料をグループごとの文字にする */
+  function ingredientLines(all: boolean) {
+    return [...document.querySelectorAll<HTMLElement>('.ing')].flatMap((ul) => {
+      const rows = [...ul.querySelectorAll('label')]
+        .filter((l) => all || !l.querySelector('input')!.checked)
+        .map((l) => `・${l.querySelector('.name')!.textContent} ${l.querySelector('.amount')!.textContent}`.trimEnd());
+      return rows.length ? [...(ul.dataset.group ? [`【${ul.dataset.group}】`] : []), ...rows] : [];
+    });
+  }
+
+  // --- 買い物リスト ---
+  $('copy')!.addEventListener('click', async () => {
+    const rows = ingredientLines(false);
+    if (!rows.length) return toast('すべての材料にチェックが入っています');
+    const size = scaleServings(recipe.dataset.servings, k);
+    const text = [recipe.dataset.title + (size ? `　${size}` : ''), ...rows, location.origin + location.pathname].join('\n');
+    const area = $<HTMLTextAreaElement>('copy-text')!;
+    area.hidden = true;
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      // アプリ内ブラウザなどでコピーが許されないときは、古い方法を試し、だめなら文章を見せる
+      area.value = text;
+      area.hidden = false;
+      area.select();
+      if (!document.execCommand('copy')) return toast('下の文章を長押ししてコピーしてください', 5000);
+      area.hidden = true;
+    }
+    toast('買い物リストをコピーしました');
+  });
+
+  // --- 調理モード ---
+  const cook = $<HTMLDialogElement>('cook');
+  if (cook) {
+    const steps = [...cook.querySelectorAll<HTMLElement>('.step')];
+    const list = $('cook-ing')!, listButton = $('cook-list')!, stage = cook.querySelector<HTMLElement>('.stage')!;
+    let at = 0, size = 0, lock: WakeLockSentinel | null = null;
+    try { size = Number(localStorage.getItem('yanke:size')) % 3 || 0; } catch {}
+
+    const paint = (listing = false) => {
+      steps.forEach((s, n) => { s.hidden = listing || n !== at; });
+      list.hidden = !listing;
+      if (listing) list.textContent = ingredientLines(true).join('\n');
+      listButton.textContent = listing ? '作り方に戻る' : '材料を見る';
+      listButton.setAttribute('aria-expanded', String(listing));
+      $('cook-pos')!.textContent = `${at + 1} / ${steps.length}`;
+      $<HTMLButtonElement>('cook-prev')!.disabled = at === 0;
+      $('cook-next')!.textContent = at === steps.length - 1 ? 'できあがり' : '次へ';
+      cook.dataset.size = String(size);
+      stage.scrollTop = 0;
+    };
+    const awake = async () => {
+      if (!cook.open || document.visibilityState !== 'visible') return;
+      try { lock = await navigator.wakeLock?.request('screen') ?? null; } catch {} // 使えない端末では何もしない
+      if (!cook.open) sleep();
+    };
+    const sleep = () => { lock?.release().catch(() => {}); lock = null; };
+    const close = () => { if (history.state?.cook) history.back(); else cook.close(); };
+    const move = (d: number) => {
+      if (at + d >= steps.length) { at = 0; return close(); }
+      at = Math.max(0, at + d);
+      paint();
+    };
+
+    $('cook-open')!.addEventListener('click', () => {
+      history.pushState({ cook: true }, ''); // スマホの「戻る」で調理モードだけを閉じる
+      cook.showModal();
+      paint();
+      awake();
+    });
+    addEventListener('popstate', () => { if (cook.open) cook.close(); });
+    cook.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+    cook.addEventListener('close', sleep);
+    document.addEventListener('visibilitychange', awake); // 別のアプリから戻ると解除されているので取り直す
+    $('cook-close')!.addEventListener('click', close);
+    $('cook-prev')!.addEventListener('click', () => move(-1));
+    $('cook-next')!.addEventListener('click', () => move(1));
+    listButton.addEventListener('click', () => paint(list.hidden));
+    $('cook-size')!.addEventListener('click', () => {
+      size = (size + 1) % 3;
+      try { localStorage.setItem('yanke:size', String(size)); } catch {}
+      cook.dataset.size = String(size);
+    });
+    cook.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') move(1);
+      if (e.key === 'ArrowLeft') move(-1);
+    });
+  }
+</script>
