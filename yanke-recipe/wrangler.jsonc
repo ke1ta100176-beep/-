@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers で配信する設定。サーバー処理はなく、dist/ のファイルだけを配る
+  "name": "yanke-recipe",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
