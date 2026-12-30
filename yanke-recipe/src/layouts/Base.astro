@@ -1,10 +1,10 @@
 ---
 import '../styles.css';
-const { title, here = '', description = '元料理人ヤンケのおもてなしレシピを、食材や料理名から探せます。',
+const { title, here = '', description = '元料理人やんけのおもてなしレシピを、食材や料理名から探せます。',
   image = '/brand/share.png',
 } = Astro.props;
 const home = here === '/';
-const name = title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳';
+const name = title ? `${title}｜やんけレシピ帳` : 'やんけレシピ帳';
 ---
 <!doctype html>
 <html lang="ja">
@@ -20,7 +20,7 @@ const name = title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta property="og:title" content={name} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="ヤンケレシピ帳" />
+    <meta property="og:site_name" content="やんけレシピ帳" />
     {Astro.site && <Fragment>
       <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
       <meta property="og:image" content={new URL(image, Astro.site)} />
@@ -31,7 +31,7 @@ const name = title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳
     <header class:list={['site', { home }]}>
       {home
         ? <img src="/brand/logo-navy.webp" alt="やんけ RECIPE BOOK" width="480" height="544" />
-        : <a href="/"><img src="/brand/mark-navy.webp" alt="" width="144" height="144" /><img class="word" src="/brand/word-navy.webp" alt="ヤンケレシピ帳" width="480" height="38" /></a>}
+        : <a href="/"><img src="/brand/mark-navy.webp" alt="" width="144" height="144" /><img class="word" src="/brand/word-navy.webp" alt="やんけレシピ帳" width="480" height="38" /></a>}
     </header>
     <main><slot /></main>
     <p id="toast" role="status"></p>

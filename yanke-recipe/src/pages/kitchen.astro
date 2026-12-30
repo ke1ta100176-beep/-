@@ -12,9 +12,9 @@ const recipesOf = (i: Item) => i.query
   ? { href: `/recipes/?q=${encodeURIComponent(i.query)}`, text: `${i.query}を使うレシピ ${find(index, { q: i.query }, aliases).length}品` }
   : null;
 ---
-<Base title="ヤンケの愛用品" here="/kitchen/" description="元料理人ヤンケが使っている調味料と調理器具。">
+<Base title="やんけの愛用品" here="/kitchen/" description="元料理人やんけが使っている調味料と調理器具。">
   <div class="page">
-    <h1><i lang="en">Essentials</i>ヤンケの愛用品</h1>
+    <h1><i lang="en">Essentials</i>やんけの愛用品</h1>
     {ads && <p class="note">このページには広告リンクが含まれます。</p>}
     {groups.map((g) => <section>
       <h2>{g.group}</h2>
