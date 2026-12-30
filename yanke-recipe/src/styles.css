@@ -211,3 +211,9 @@ a.wide { display: grid; grid-auto-flow: column; place-content: center; place-ite
 .openchat small { color: var(--soft); }
 footer.site a { display: inline-block; padding: 10px 12px; }
 .page > h1 { margin-top: 18px; }
+/* 調理モード：手順のすぐ下に、その工程で使う材料と分量 */
+#cook .step p { white-space: pre-line; }
+#cook .use { list-style: none; margin: 26px 0 0; padding: 4px 18px; border-radius: 6px; background: var(--wash); font-size: 1.15rem; }
+#cook .use li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 9px 0; }
+#cook .use li + li { border-top: 1px solid var(--line); }
+#cook .use .amount { flex: none; max-width: 55%; text-align: right; font-weight: 600; }

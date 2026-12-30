@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import OpenChat from '../../components/OpenChat.astro';
 import Card from '../../components/Card.astro';
 import { recipes, inCategory } from '../../lib/recipes';
+import { stepItems } from '../../lib/stepitems.mjs';
 export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
 const { r } = Astro.props;
 const missing = r.steps.length === 0, cut = r.review.includes('steps_cut');
@@ -14,8 +15,9 @@ const facts = [
 const scalable = r.ingredients.some((g) => g.items.some((i) => 'name' in i && i.parts));
 const kind = r.types[0] ?? '';
 const related = kind ? inCategory(kind).filter((x) => x.i !== r.id).slice(0, 8) : [];
-// 調理モードは大きな文字で折り返すので、原文の改行を区切りの空白に置き換える
-const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n/g, '　');
+type Named = { name: string; amount: string | null; parts: unknown };
+const refs: number[][][] = stepItems(r.ingredients, r.steps);
+const uses = refs.map((step) => step.map(([g, i]) => r.ingredients[g].items[i] as Named));
 ---
 <Base title={r.title} description={`${r.title}の材料と作り方。`} image={`/share/${r.photo}.jpg`}>
   <article class="recipe" data-id={r.id} data-title={r.title} data-servings={r.servings ?? ''}>
@@ -80,9 +82,14 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
       <button type="button" id="cook-size" aria-label="文字の大きさを変える">文字<b>大</b></button>
     </header>
     <div class="stage" tabindex="-1">
-      {r.steps.map((s) => <div class="step" hidden>
+      {r.steps.map((s, n) => <div class="step" hidden>
         {s.section && <h3>{s.section}</h3>}
-        <p><span class="no">{s.label}</span>{flow(s.text)}</p>
+        <p><span class="no">{s.label}</span>{s.text}</p>
+        {/* 分量は class="amount" なので、倍率を変えると材料の一覧と一緒に変わる */}
+        {uses[n].length > 0 && <ul class="use" aria-label="この工程で使う材料">{uses[n].map((i) => <li>
+          <span>{i.name}</span>
+          <span class="amount" data-amount={i.amount ?? ''} data-parts={i.parts ? JSON.stringify(i.parts) : undefined}>{i.amount}</span>
+        </li>)}</ul>}
       </div>)}
       {cut && <div class="step" hidden><p>続きの作り方は、Instagramの投稿でご覧ください。</p></div>}
       <div id="cook-ing" hidden></div>
