@@ -1,11 +1,28 @@
 {
-  // Cloudflare Workers で配信する設定。サーバー処理はなく、dist/ のファイルだけを配る
+  // Cloudflare Workers で配信する設定。worker/ が合言葉を確かめてから、dist/ のファイルを配る
   "name": "yanke-recipe",
+  "main": "worker/index.mjs",
   "compatibility_date": "2026-12-27",
   "workers_dev": true, // yanke-recipe.◯◯.workers.dev のURLを有効にする
   "preview_urls": false,
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // 「!」は、合言葉なしで見せるもの。入力画面とリンクのプレビューに使う画像だけにする
+    "run_worker_first": [
+      "/*",
+      "!/brand/header-navy.webp",
+      "!/brand/share.png",
+      "!/brand/icon-192.png",
+      "!/brand/icon-512.png",
+      "!/favicon.png",
+      "!/apple-touch-icon.png",
+      "!/manifest.webmanifest"
+    ]
+  },
+  // 合言葉の試しすぎを防ぐ。同じ接続元から1分に30回まで
+  "ratelimits": [
+    { "name": "TRIES", "namespace_id": "1001", "simple": { "limit": 30, "period": 60 } }
+  ]
 }
