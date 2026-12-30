@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../../data/pantry.json';
+import { inCategory } from '../lib/recipes';
+// 銘柄や道具は「愛用品」に、ここには銘柄を問わない調味料と副材料だけを置く
+const items = data.map((i) => ({ ...i, hits: inCategory(`p:${i.name}`) }));
+const groups = [...new Set(items.map((i) => i.group))];
+---
+<Base title="あると便利な常備品" description="やんけのレシピによく出てくる調味料と副材料のリスト。">
+  <div class="page">
+    <h1><i lang="en">Pantry</i>あると便利な常備品</h1>
+    <p class="note">レシピによく出てくる調味料と副材料です。押すと、使うレシピが見られます。</p>
+    {groups.map((g) => <section>
+      <h2>{g}</h2>
+      <ul class="pantry">{items.filter((i) => i.group === g).map((i) => <li><a href={`/recipes/?cat=${encodeURIComponent(`p:${i.name}`)}`}>
+        <b>{i.name}</b><span>{i.hits.length}品</span>
+        <div>{i.hits.slice(0, 3).map((r) => <img src={`/photos/${r.p}-s.webp`} alt="" width="440" height="550" loading="lazy" />)}</div>
+      </a></li>)}</ul>
+    </section>)}
+    <a class="wide" href="/kitchen/">やんけの愛用品を見る</a>
+  </div>
+</Base>

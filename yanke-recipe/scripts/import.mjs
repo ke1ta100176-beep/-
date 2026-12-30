@@ -1,6 +1,8 @@
 // 整形済みデータ（recipes_clean.json）から、サイトに要る項目だけを data/ に取り込む。
+// 同じフォルダにある dressings.json（ドレッシング）と pantry.json（常備品）も取り込む。
 // 使い方: node scripts/import.mjs <recipes_clean.json>
 import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { reflow } from '../src/lib/reflow.mjs';
 
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -48,7 +50,10 @@ for (const [key, whole, , words] of PARTS) {
   aliases[key] = [key, ...words];
 }
 
-const recipes = src.recipes.map((r) => labelPr({
+// まとめ投稿など、ほかの投稿と重複するレシピは載せない。古いURLは残したほうへ送る（astro.config.mjs）
+const shown = src.recipes.filter((r) => !r.hidden);
+const moved = Object.fromEntries(src.recipes.filter((r) => r.hidden && r.merged_into).map((r) => [r.id, r.merged_into]));
+const recipes = shown.map((r) => labelPr({
   id: r.id,
   photo: r.image.match(/(\d{3})_/)[1],
   title: covers[r.id] ?? r.title,
@@ -73,4 +78,20 @@ const recipes = src.recipes.map((r) => labelPr({
 if (new Set(recipes.map((r) => r.id)).size !== recipes.length) throw new Error('IDが重複しています');
 writeFileSync(data('recipes.json'), JSON.stringify(recipes, null, 1) + '\n');
 writeFileSync(data('aliases.json'), JSON.stringify(aliases, null, 1) + '\n');
+
+const ids = new Set(recipes.map((r) => r.id));
+const likes = new Map(recipes.map((r) => [r.id, r.likes]));
+const live = (list) => [...new Set(list.map((id) => moved[id] ?? id))].filter((id) => ids.has(id)).sort((a, b) => likes.get(b) - likes.get(a));
+const folder = dirname(process.argv[2]);
+const dressings = read(join(folder, 'dressings.json')).map((d) => ({
+  id: d.id, name: d.name, group: d.group, basic: d.basic,
+  items: d.items.map((i) => ({ name: i.name, amount: i.amount, parts: i.amount_parts })),
+  steps: d.steps.map(reflow), note: d.note, pairs: d.pairs, recipes: live(d.recipes),
+  fits: Object.fromEntries(Object.entries(d.pairs_by_recipe).map(([id, foods]) => [moved[id] ?? id, foods])), // 料理ごとの合う食材
+}));
+const pantry = read(join(folder, 'pantry.json')).map((p) => ({ name: p.name, group: p.group, recipes: live(p.recipes) }));
+if (Object.values(moved).some((id) => !ids.has(id))) throw new Error('転送先のレシピがありません');
+if (/アルペンザルツ/.test(JSON.stringify([dressings, pantry]))) throw new Error('アルペンザルツの表記が残っています');
+for (const [n, v] of Object.entries({ dressings, pantry, moved })) writeFileSync(data(`${n}.json`), JSON.stringify(v, null, 1) + '\n');
+console.log('ドレッシング', dressings.length, '/ 常備品', pantry.length, '/ 重複として外した', Object.keys(moved).length);
 console.log(recipes.length, '件 / 料理名の確認待ち', recipes.filter((r) => r.titleCheck).length);

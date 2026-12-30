@@ -3,9 +3,11 @@ import Base from '../../layouts/Base.astro';
 import OpenChat from '../../components/OpenChat.astro';
 import Card from '../../components/Card.astro';
 import { recipes, inCategory } from '../../lib/recipes';
+import dressings from '../../../data/dressings.json';
 import { stepItems } from '../../lib/stepitems.mjs';
 export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
 const { r } = Astro.props;
+const ownDressings = dressings.filter((d) => d.recipes.includes(r.id));
 const missing = r.steps.length === 0, cut = r.review.includes('steps_cut');
 const facts = [
   ['分量', r.servings],
@@ -50,6 +52,7 @@ const uses = refs.map((step) => step.map(([g, i]) => r.ingredients[g].items[i] a
                 <span class="amount" data-amount={i.amount ?? ''} data-parts={i.parts ? JSON.stringify(i.parts) : undefined}>{i.amount}</span>
               </label></li>)}</ul>
         </>)}
+        {ownDressings.map((d) => <a class="hint" href={`/dressings/#${d.id}`}>{d.name}だけを見る</a>)}
         <button class="wide" id="copy" type="button">買い物リストをコピー</button>
         <p class="note">家にあるものにチェックを入れると、残りだけをコピーします。</p>
         <textarea id="copy-text" readonly hidden rows="8" aria-label="買い物リスト"></textarea>

@@ -1,0 +1,3280 @@
+[
+ {
+  "id": "lemon",
+  "name": "レモンドレッシング",
+  "group": "柑橘",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "オリーブオイル3に対してレモン汁1の割合で合わせ、塩、胡椒で調味する。"
+  ],
+  "note": "砂糖をひとつまみ足す形もあります（カンパチのミキュイ、酒粕チーズのサーモンロール）。",
+  "pairs": [
+   "ブリ",
+   "鮭・サーモン",
+   "梨",
+   "カニ",
+   "アボカド",
+   "かぶ",
+   "柿",
+   "ホタテ",
+   "タコ",
+   "洋梨",
+   "ホタルイカ",
+   "大根",
+   "牡蠣",
+   "アジ",
+   "カンパチ",
+   "桃",
+   "エビ",
+   "なす"
+  ],
+  "recipes": [
+   "18016825610322796",
+   "18067280522788121",
+   "18084130783661808",
+   "18063348670761074",
+   "18063578333792548",
+   "18011140202559059",
+   "18041233340705316",
+   "17877350319531270",
+   "17902497831163379",
+   "18427523332118739",
+   "18131480734413774",
+   "17845687608456411",
+   "18050456851973310",
+   "17892432708235174",
+   "18121527445369662",
+   "18318327052149227"
+  ],
+  "fits": {
+   "18016825610322796": [
+    "ブリ"
+   ],
+   "18067280522788121": [
+    "鮭・サーモン",
+    "梨"
+   ],
+   "18084130783661808": [
+    "カニ",
+    "アボカド"
+   ],
+   "18063348670761074": [
+    "かぶ",
+    "柿"
+   ],
+   "18063578333792548": [
+    "ホタテ",
+    "柿"
+   ],
+   "18011140202559059": [
+    "タコ",
+    "アボカド"
+   ],
+   "18041233340705316": [
+    "洋梨",
+    "ホタテ"
+   ],
+   "17877350319531270": [
+    "ホタルイカ"
+   ],
+   "17902497831163379": [
+    "ブリ",
+    "大根"
+   ],
+   "18427523332118739": [
+    "牡蠣",
+    "柿"
+   ],
+   "18131480734413774": [
+    "アジ"
+   ],
+   "17845687608456411": [
+    "カンパチ"
+   ],
+   "18050456851973310": [
+    "かぶ"
+   ],
+   "17892432708235174": [
+    "鮭・サーモン"
+   ],
+   "18121527445369662": [
+    "桃",
+    "エビ"
+   ],
+   "18318327052149227": [
+    "桃",
+    "なす"
+   ]
+  }
+ },
+ {
+  "id": "honey-lemon",
+  "name": "ハチミツレモンドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ハチミツ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩コショウ",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "ブラックペッパー",
+    "amount": "適量",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料をすべて混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "鮭・サーモン",
+   "柿"
+  ],
+  "recipes": [
+   "18079084244433639"
+  ],
+  "fits": {
+   "18079084244433639": [
+    "鮭・サーモン",
+    "柿"
+   ]
+  }
+ },
+ {
+  "id": "yuzu",
+  "name": "柚子ドレッシング",
+  "group": "柑橘",
+  "basic": true,
+  "items": [
+   {
+    "name": "柚子の果汁",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "適量",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全て混ぜ合わせておく。"
+  ],
+  "note": null,
+  "pairs": [
+   "マグロ",
+   "アボカド",
+   "ブリ",
+   "かぶ",
+   "大根",
+   "洋梨"
+  ],
+  "recipes": [
+   "17878413492178384",
+   "17874309702662494",
+   "17924811954187012"
+  ],
+  "fits": {
+   "17878413492178384": [
+    "マグロ",
+    "アボカド"
+   ],
+   "17874309702662494": [
+    "ブリ",
+    "かぶ",
+    "大根"
+   ],
+   "17924811954187012": [
+    "ブリ",
+    "洋梨"
+   ]
+  }
+ },
+ {
+  "id": "sudachi",
+  "name": "すだちドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "すだち",
+    "amount": "1/2個",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "秋刀魚"
+  ],
+  "recipes": [
+   "18054019418538269"
+  ],
+  "fits": {
+   "18054019418538269": [
+    "秋刀魚"
+   ]
+  }
+ },
+ {
+  "id": "lime",
+  "name": "ライムドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "ライムジュース",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "ライムの皮",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "適量",
+    "parts": null
+   },
+   {
+    "name": "玉ねぎのみじん切り",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "はちみつ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   }
+  ],
+  "steps": [
+   "材料を全て混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "ブリ",
+   "春菊"
+  ],
+  "recipes": [
+   "18431488438110626"
+  ],
+  "fits": {
+   "18431488438110626": [
+    "ブリ",
+    "春菊"
+   ]
+  }
+ },
+ {
+  "id": "mikan",
+  "name": "みかんドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "みかん",
+    "amount": "1個",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "個"
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ディルみじん切り",
+    "amount": "2枝分",
+    "parts": {
+     "before": "",
+     "value": 2,
+     "value_to": null,
+     "after": "枝分"
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "みかんの皮を剥いて房取りし、残った薄皮と果肉はよく絞る。",
+   "ボウルにみかんと調味料、ディルを加えてよく混ぜる。"
+  ],
+  "note": "果汁だけで作る形もあります（早生みかんとタコのカルパッチョ）。",
+  "pairs": [
+   "ホタテ",
+   "みかん",
+   "タコ"
+  ],
+  "recipes": [
+   "18012382421668507",
+   "17999951286035021"
+  ],
+  "fits": {
+   "18012382421668507": [
+    "ホタテ",
+    "みかん"
+   ],
+   "17999951286035021": [
+    "タコ",
+    "みかん"
+   ]
+  }
+ },
+ {
+  "id": "amanatsu",
+  "name": "甘夏ドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "甘夏のジュース",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "砂糖",
+    "amount": "ひとつまみ",
+    "parts": null
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "ボウルに材料を全て入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "タイ",
+   "甘夏"
+  ],
+  "recipes": [
+   "18118416097458719"
+  ],
+  "fits": {
+   "18118416097458719": [
+    "タイ",
+    "甘夏"
+   ]
+  }
+ },
+ {
+  "id": "hassaku",
+  "name": "八朔ドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "八朔果汁",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "八朔果肉",
+    "amount": "適量",
+    "parts": null
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "カンパチ",
+   "八朔",
+   "スナップエンドウ",
+   "インゲン"
+  ],
+  "recipes": [
+   "17865733560586499"
+  ],
+  "fits": {
+   "17865733560586499": [
+    "カンパチ",
+    "八朔",
+    "スナップエンドウ",
+    "インゲン"
+   ]
+  }
+ },
+ {
+  "id": "kinkan",
+  "name": "金柑ドレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "金柑",
+    "amount": "1個(微塵切り)",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "個"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "黒こしょう",
+    "amount": "多め",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "金柑は細かく刻む。",
+   "材料を混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "白子",
+   "金柑",
+   "牛肉"
+  ],
+  "recipes": [
+   "17911484520291392",
+   "18037829507535882"
+  ],
+  "fits": {
+   "17911484520291392": [
+    "白子",
+    "金柑"
+   ],
+   "18037829507535882": [
+    "牛肉",
+    "金柑"
+   ]
+  }
+ },
+ {
+  "id": "grapefruit-ginger",
+  "name": "グレープフルーツのジンジャードレッシング",
+  "group": "柑橘",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "グレープフルーツジュース",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "おろししょうが",
+    "amount": "2g",
+    "parts": {
+     "before": "",
+     "value": 2,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "ハチミツ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ブラックペッパー",
+    "amount": "多め",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全て混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "カツオ",
+   "グレープフルーツ"
+  ],
+  "recipes": [
+   "18066315980305186"
+  ],
+  "fits": {
+   "18066315980305186": [
+    "カツオ",
+    "グレープフルーツ"
+   ]
+  }
+ },
+ {
+  "id": "vinaigrette",
+  "name": "ヴィネグレット（白ワインビネガー）",
+  "group": "ビネガー",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインヴィネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全てボウルに入れて良く混ぜておく。"
+  ],
+  "note": null,
+  "pairs": [
+   "マグロ",
+   "タイ",
+   "金柑",
+   "鮭・サーモン",
+   "生ハム",
+   "いちじく",
+   "卵"
+  ],
+  "recipes": [
+   "18254117209271919",
+   "17937816737999479",
+   "18075201877680417",
+   "18112956094435398",
+   "18065662552604194",
+   "17980178198719571",
+   "18010760489309414"
+  ],
+  "fits": {
+   "18254117209271919": [
+    "マグロ"
+   ],
+   "17937816737999479": [
+    "タイ",
+    "金柑"
+   ],
+   "18075201877680417": [
+    "タイ"
+   ],
+   "18112956094435398": [
+    "鮭・サーモン"
+   ],
+   "18065662552604194": [
+    "マグロ",
+    "生ハム"
+   ],
+   "17980178198719571": [
+    "鮭・サーモン",
+    "いちじく"
+   ],
+   "18010760489309414": [
+    "卵"
+   ]
+  }
+ },
+ {
+  "id": "mustard-vinaigrette",
+  "name": "粒マスタードのヴィネグレット",
+  "group": "ビネガー",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインヴィネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "粒マスタード",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩、こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "イカ",
+   "ズッキーニ"
+  ],
+  "recipes": [
+   "18054639529677604"
+  ],
+  "fits": {
+   "18054639529677604": [
+    "イカ",
+    "ズッキーニ"
+   ]
+  }
+ },
+ {
+  "id": "honey-mustard",
+  "name": "ハチミツマスタードドレッシング",
+  "group": "ビネガー",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ3",
+    "parts": {
+     "before": "大さじ",
+     "value": 3,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ハチミツ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "粒マスタード",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "玉ねぎみじん切り",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ケッパーみじん切り",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "ボウルに材料を入れてよく混ぜる。"
+  ],
+  "note": "ディジョンマスタードで作る形もあります（新じゃがのニース風サラダ）。",
+  "pairs": [
+   "じゃがいも",
+   "イカ",
+   "インゲン",
+   "トマト"
+  ],
+  "recipes": [
+   "18261969559273539",
+   "18035134868624717"
+  ],
+  "fits": {
+   "18261969559273539": [
+    "じゃがいも",
+    "イカ"
+   ],
+   "18035134868624717": [
+    "じゃがいも",
+    "インゲン",
+    "トマト"
+   ]
+  }
+ },
+ {
+  "id": "white-balsamic",
+  "name": "ホワイトバルサミコドレッシング",
+  "group": "ビネガー",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ホワイトバルサミコ酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料をボウルに入れてよく混ぜておく。"
+  ],
+  "note": "玉ねぎのみじん切りを足す形もあります（いちじくのサラダ仕立て）。",
+  "pairs": [
+   "いちじく",
+   "インゲン",
+   "カマンベール",
+   "タイ"
+  ],
+  "recipes": [
+   "17971973579910474",
+   "18047347616201809"
+  ],
+  "fits": {
+   "17971973579910474": [
+    "いちじく",
+    "インゲン",
+    "カマンベール"
+   ],
+   "18047347616201809": [
+    "タイ",
+    "いちじく"
+   ]
+  }
+ },
+ {
+  "id": "honey-balsamic",
+  "name": "ハニーバルサミコドレッシング",
+  "group": "ビネガー",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "バルサミコ酢",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "はちみつ",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料をボウルに入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "ほうれん草",
+   "いちご",
+   "モッツァレラ",
+   "生ハム"
+  ],
+  "recipes": [
+   "18059767531721439"
+  ],
+  "fits": {
+   "18059767531721439": [
+    "ほうれん草",
+    "いちご",
+    "モッツァレラ",
+    "生ハム"
+   ]
+  }
+ },
+ {
+  "id": "onion-balsamic",
+  "name": "玉ねぎと粒マスタードのバルサミコドレッシング",
+  "group": "ビネガー",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "バルサミコ酢",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "玉ねぎみじん切り",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "粒マスタード",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "荒く砕いた黒胡椒",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "塩",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "ボウルに材料を全て入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "ローストビーフ",
+   "トマト"
+  ],
+  "recipes": [
+   "17851432515308063"
+  ],
+  "fits": {
+   "17851432515308063": [
+    "ローストビーフ",
+    "トマト"
+   ]
+  }
+ },
+ {
+  "id": "honey-red-wine-vinegar",
+  "name": "ハチミツと赤ワインビネガーのドレッシング",
+  "group": "ビネガー",
+  "basic": true,
+  "items": [
+   {
+    "name": "ハチミツ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "赤ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   }
+  ],
+  "steps": [
+   "ボウルに材料を入れてよく混ぜ合わせる。"
+  ],
+  "note": "玉ねぎと塩こしょうを足す形もあります（ホタルイカのブルスケッタ）。",
+  "pairs": [
+   "ホタルイカ",
+   "生ハム",
+   "トマト",
+   "いちご"
+  ],
+  "recipes": [
+   "17846274297406653",
+   "18017560589448836"
+  ],
+  "fits": {
+   "17846274297406653": [
+    "ホタルイカ",
+    "生ハム"
+   ],
+   "18017560589448836": [
+    "トマト",
+    "いちご"
+   ]
+  }
+ },
+ {
+  "id": "nama-ham",
+  "name": "生ハムドレッシング",
+  "group": "ビネガー",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "大白胡麻油",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "赤ワインビネガー",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "生ハム刻み",
+    "amount": "1枚分",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "枚分"
+    }
+   }
+  ],
+  "steps": [
+   "材料を全てボウルに入れ、よく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "モッツァレラ",
+   "いちご",
+   "オリーブ（実）"
+  ],
+  "recipes": [
+   "17972871569803570"
+  ],
+  "fits": {
+   "17972871569803570": [
+    "モッツァレラ",
+    "いちご",
+    "オリーブ（実）"
+   ]
+  }
+ },
+ {
+  "id": "gari",
+  "name": "ガリドレッシング",
+  "group": "ビネガー",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "グレープフルーツジュース",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レッドワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "はちみつ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ガリみじん切り",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "レッドオニオンみじん切り",
+    "amount": "10g",
+    "parts": {
+     "before": "",
+     "value": 10,
+     "value_to": null,
+     "after": "g"
+    }
+   }
+  ],
+  "steps": [
+   "材料をボウルに全て入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "エビ"
+  ],
+  "recipes": [
+   "18042269000545890"
+  ],
+  "fits": {
+   "18042269000545890": [
+    "エビ"
+   ]
+  }
+ },
+ {
+  "id": "blueberry",
+  "name": "ブルーベリードレッシング",
+  "group": "フルーツ",
+  "basic": false,
+  "items": [
+   {
+    "name": "冷凍有機ブルーベリー",
+    "amount": "50g",
+    "parts": {
+     "before": "",
+     "value": 50,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ハチミツ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   }
+  ],
+  "steps": [
+   "材料を全てボウルに入れて混ぜ合わせ、冷凍のブルーベリーが溶けるまでしっかりと馴染ませる。"
+  ],
+  "note": null,
+  "pairs": [
+   "鮭・サーモン",
+   "ブルーベリー"
+  ],
+  "recipes": [
+   "17947044060213383-1"
+  ],
+  "fits": {
+   "17947044060213383-1": [
+    "鮭・サーモン",
+    "ブルーベリー"
+   ]
+  }
+ },
+ {
+  "id": "strawberry",
+  "name": "いちごドレッシング",
+  "group": "フルーツ",
+  "basic": false,
+  "items": [
+   {
+    "name": "いちごジャム",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "赤ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "いちご",
+    "amount": "2粒",
+    "parts": {
+     "before": "",
+     "value": 2,
+     "value_to": null,
+     "after": "粒"
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "いちごは5mm角に切る。",
+   "材料をまぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "タイ",
+   "いちご"
+  ],
+  "recipes": [
+   "17983913765947741"
+  ],
+  "fits": {
+   "17983913765947741": [
+    "タイ",
+    "いちご"
+   ]
+  }
+ },
+ {
+  "id": "kyoho",
+  "name": "巨峰ドレッシング",
+  "group": "フルーツ",
+  "basic": false,
+  "items": [
+   {
+    "name": "刻んだ巨峰(切り落とした天地の部分)",
+    "amount": null,
+    "parts": null
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レッドワインビネガー",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "蜂蜜",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "紫玉ねぎのみじん切り",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "胡椒",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料をすべて混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "カツオ",
+   "ぶどう"
+  ],
+  "recipes": [
+   "18121111369718766"
+  ],
+  "fits": {
+   "18121111369718766": [
+    "カツオ",
+    "ぶどう"
+   ]
+  }
+ },
+ {
+  "id": "kaki",
+  "name": "柿のドレッシング",
+  "group": "フルーツ",
+  "basic": false,
+  "items": [
+   {
+    "name": "柿(端材を含む)",
+    "amount": "100〜120g",
+    "parts": {
+     "before": "",
+     "value": 100,
+     "value_to": 120,
+     "after": "g"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ3",
+    "parts": {
+     "before": "大さじ",
+     "value": 3,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ホワイトバルサミコ",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "適量",
+    "parts": null
+   },
+   {
+    "name": "胡椒",
+    "amount": "適量",
+    "parts": null
+   },
+   {
+    "name": "ターメリック",
+    "amount": "少々(お好みで)",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全てブレンダーに入れ、なめらかになるまで撹拌する。"
+  ],
+  "note": null,
+  "pairs": [
+   "ホタテ",
+   "柿"
+  ],
+  "recipes": [
+   "18063578333792548"
+  ],
+  "fits": {
+   "18063578333792548": [
+    "ホタテ",
+    "柿"
+   ]
+  }
+ },
+ {
+  "id": "plum",
+  "name": "プラムのドレッシング",
+  "group": "フルーツ",
+  "basic": false,
+  "items": [
+   {
+    "name": "プラム(すりおろし)",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "梅干しペースト(甘め)",
+    "amount": "1個分",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "大葉みじん切り",
+    "amount": "2枚分",
+    "parts": {
+     "before": "",
+     "value": 2,
+     "value_to": null,
+     "after": "枚分"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "ホワイトバルサミコ酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "すだち汁",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   }
+  ],
+  "steps": [
+   "材料を全て混ぜ合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "カツオ",
+   "すもも"
+  ],
+  "recipes": [
+   "18059692841047574"
+  ],
+  "fits": {
+   "18059692841047574": [
+    "カツオ",
+    "すもも"
+   ]
+  }
+ },
+ {
+  "id": "caesar",
+  "name": "柚子胡椒シーザードレッシング",
+  "group": "クリーミー",
+  "basic": true,
+  "items": [
+   {
+    "name": "マヨネーズ",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "アンチョビ",
+    "amount": "1枚",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "枚"
+    }
+   },
+   {
+    "name": "柚子胡椒",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "パルメザンチーズ",
+    "amount": "10g",
+    "parts": {
+     "before": "",
+     "value": 10,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "生クリーム",
+    "amount": "20g",
+    "parts": {
+     "before": "",
+     "value": 20,
+     "value_to": null,
+     "after": "g"
+    }
+   }
+  ],
+  "steps": [
+   "材料を合わせる。"
+  ],
+  "note": "パルメザンチーズは粉チーズでも可。",
+  "pairs": [
+   "キャベツ"
+  ],
+  "recipes": [
+   "18061985737985988"
+  ],
+  "fits": {
+   "18061985737985988": [
+    "キャベツ"
+   ]
+  }
+ },
+ {
+  "id": "thousand-island",
+  "name": "サウザンドレッシング",
+  "group": "クリーミー",
+  "basic": true,
+  "items": [
+   {
+    "name": "マヨネーズ",
+    "amount": "200g",
+    "parts": {
+     "before": "",
+     "value": 200,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "スイートチリソース",
+    "amount": "30g",
+    "parts": {
+     "before": "",
+     "value": 30,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "トマトペースト",
+    "amount": "6g",
+    "parts": {
+     "before": "",
+     "value": 6,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ケチャップ",
+    "amount": "8g",
+    "parts": {
+     "before": "",
+     "value": 8,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "お酢",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "パプリカパウダー",
+    "amount": "3g",
+    "parts": {
+     "before": "",
+     "value": 3,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "玉ねぎみじん切り",
+    "amount": "60g",
+    "parts": {
+     "before": "",
+     "value": 60,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "緑ピーマンみじん切り",
+    "amount": "30g",
+    "parts": {
+     "before": "",
+     "value": 30,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "赤ピーマンみじん切り",
+    "amount": "30g",
+    "parts": {
+     "before": "",
+     "value": 30,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "黒オリーブみじん切り",
+    "amount": "25g",
+    "parts": {
+     "before": "",
+     "value": 25,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "コルニッションみじん切り",
+    "amount": "25g",
+    "parts": {
+     "before": "",
+     "value": 25,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ケッパーみじん切り",
+    "amount": "25g",
+    "parts": {
+     "before": "",
+     "value": 25,
+     "value_to": null,
+     "after": "g"
+    }
+   }
+  ],
+  "steps": [
+   "玉ねぎ、ピーマンは軽く塩揉みをし、よく絞っておく。",
+   "ボウルに材料を全て入れ、よく混ぜる。\n塩胡椒で味を整える。"
+  ],
+  "note": null,
+  "pairs": [],
+  "recipes": [
+   "18047593072813493"
+  ],
+  "fits": {
+   "18047593072813493": []
+  }
+ },
+ {
+  "id": "blue-cheese",
+  "name": "ブルーチーズヴィネグレット",
+  "group": "クリーミー",
+  "basic": false,
+  "items": [
+   {
+    "name": "ブルーチーズ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ハチミツ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "オリーブ油",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩、こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "ブルーチーズと蜂蜜を混ぜ合わせたところに、オリーブ油、酢、塩、胡椒を加えて混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "鮭・サーモン"
+  ],
+  "recipes": [
+   "17852700483200184"
+  ],
+  "fits": {
+   "17852700483200184": [
+    "鮭・サーモン"
+   ]
+  }
+ },
+ {
+  "id": "ginger",
+  "name": "生姜ドレッシング",
+  "group": "香味・ハーブ",
+  "basic": true,
+  "items": [
+   {
+    "name": "生姜みじんぎり",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "適量",
+    "parts": null
+   },
+   {
+    "name": "こしょう",
+    "amount": "適量",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "ホタテ",
+   "金柑",
+   "エビ"
+  ],
+  "recipes": [
+   "17950703213768207",
+   "17940785486922841"
+  ],
+  "fits": {
+   "17950703213768207": [
+    "ホタテ",
+    "金柑"
+   ],
+   "17940785486922841": [
+    "エビ",
+    "金柑"
+   ]
+  }
+ },
+ {
+  "id": "honey-ginger",
+  "name": "ハチミツ生姜ドレッシング",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "生姜(すりおろし)",
+    "amount": "1片",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "片"
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レッドワインヴィネガー又はお酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "はちみつ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩、こしょう",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "コリアンダーパウダー",
+    "amount": "少々(あれば)",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全て混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "カツオ",
+   "グレープフルーツ"
+  ],
+  "recipes": [
+   "18085277722482686"
+  ],
+  "fits": {
+   "18085277722482686": [
+    "カツオ",
+    "グレープフルーツ"
+   ]
+  }
+ },
+ {
+  "id": "shin-tamanegi",
+  "name": "新玉ねぎドレッシング",
+  "group": "香味・ハーブ",
+  "basic": true,
+  "items": [
+   {
+    "name": "新玉ねぎ",
+    "amount": "2個",
+    "parts": {
+     "before": "",
+     "value": 2,
+     "value_to": null,
+     "after": "個"
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "80g",
+    "parts": {
+     "before": "",
+     "value": 80,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "6g〜(味を見て調整)",
+    "parts": {
+     "before": "",
+     "value": 6,
+     "value_to": null,
+     "after": "g〜"
+    }
+   }
+  ],
+  "steps": [
+   "新玉ねぎは繊維に逆らって薄切りにする。",
+   "ジップロックに薄切りにした新玉ねぎ、塩を入れてよく揉み込み、10分置く。\n白ワインビネガーを加えてさらに5分馴染ませる。"
+  ],
+  "note": null,
+  "pairs": [
+   "鮭・サーモン",
+   "アボカド"
+  ],
+  "recipes": [
+   "18031191653323907"
+  ],
+  "fits": {
+   "18031191653323907": [
+    "鮭・サーモン",
+    "アボカド"
+   ]
+  }
+ },
+ {
+  "id": "lemon-herb",
+  "name": "レモンハーブドレッシング",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "お好みのハーブみじん切り",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "新玉ねぎ",
+    "amount": "10g",
+    "parts": {
+     "before": "",
+     "value": 10,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を全てボウルに入れてよく混ぜる。"
+  ],
+  "note": "ハーブはイタリアンパセリやセルフィーユ。白ワインビネガーとレモンの皮を足す形もあります（カンパチの炙り）。",
+  "pairs": [
+   "ホタルイカ",
+   "スナップエンドウ",
+   "カンパチ",
+   "ふきのとう"
+  ],
+  "recipes": [
+   "18054012074514069",
+   "18394754281102879"
+  ],
+  "fits": {
+   "18054012074514069": [
+    "ホタルイカ",
+    "スナップエンドウ"
+   ],
+   "18394754281102879": [
+    "カンパチ",
+    "ふきのとう"
+   ]
+  }
+ },
+ {
+  "id": "mint",
+  "name": "ミントドレッシング",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ライムジュース",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "カイエンペッパーパウダー",
+    "amount": "1振り",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "振り"
+    }
+   },
+   {
+    "name": "ミント(みじん切り)",
+    "amount": "6枝分くらい",
+    "parts": {
+     "before": "",
+     "value": 6,
+     "value_to": null,
+     "after": "枝分くらい"
+    }
+   },
+   {
+    "name": "イタリアンパセリ(みじん切り)",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "塩、こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "アジ",
+   "きゅうり",
+   "パプリカ",
+   "トマト"
+  ],
+  "recipes": [
+   "18069495496555608"
+  ],
+  "fits": {
+   "18069495496555608": [
+    "アジ",
+    "きゅうり",
+    "パプリカ",
+    "トマト"
+   ]
+  }
+ },
+ {
+  "id": "hot-mint-pinenut",
+  "name": "松の実とミントのホットヴィネグレット",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインヴィネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "はちみつ",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "新玉ねぎ",
+    "amount": "10g",
+    "parts": {
+     "before": "",
+     "value": 10,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "松の実",
+    "amount": "5g",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "ミント",
+    "amount": "1g",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "g"
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "松の実は荒く刻む。\nミントと新玉ねぎはみじん切りにする。",
+   "鍋にオリーブ油と白ワインヴィネガーを入れて温める。\n温まったらはちみつ、塩を加えてよく混ぜ、火を消して玉ねぎ、松の実、ミントを入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "タイ",
+   "スナップエンドウ"
+  ],
+  "recipes": [
+   "18045431570338152"
+  ],
+  "fits": {
+   "18045431570338152": [
+    "タイ",
+    "スナップエンドウ"
+   ]
+  }
+ },
+ {
+  "id": "lemon-fish-sauce",
+  "name": "レモンと魚醤のドレッシング",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン",
+    "amount": "1/2個(絞り汁小さじ1+皮)",
+    "parts": null
+   },
+   {
+    "name": "魚醤",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "パセリ(みじん切り)",
+    "amount": "ひとつまみ",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を合わせる。"
+  ],
+  "note": null,
+  "pairs": [
+   "マグロ",
+   "生ハム"
+  ],
+  "recipes": [
+   "18013405301210480"
+  ],
+  "fits": {
+   "18013405301210480": [
+    "マグロ",
+    "生ハム"
+   ]
+  }
+ },
+ {
+  "id": "lime-nampla",
+  "name": "ライムとナンプラーのドレッシング",
+  "group": "香味・ハーブ",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ライムジュース",
+    "amount": "1/2個分",
+    "parts": {
+     "before": "",
+     "value": 0.5,
+     "value_to": null,
+     "after": "個分"
+    }
+   },
+   {
+    "name": "カイエンヌペッパーパウダー",
+    "amount": "ごく少量",
+    "parts": null
+   },
+   {
+    "name": "ナンプラー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "ボウルにライムを搾る。\n残りの材料を加えてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "イカ",
+   "トマト",
+   "きゅうり",
+   "パプリカ"
+  ],
+  "recipes": [
+   "18071162728912522"
+  ],
+  "fits": {
+   "18071162728912522": [
+    "イカ",
+    "トマト",
+    "きゅうり",
+    "パプリカ"
+   ]
+  }
+ },
+ {
+  "id": "yuzu-kosho",
+  "name": "柚子胡椒ドレッシング",
+  "group": "和風",
+  "basic": true,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ2",
+    "parts": {
+     "before": "小さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "こしょう",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "柚子胡椒",
+    "amount": "お好みで",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を混ぜ合わせる。"
+  ],
+  "note": "レモン汁の代わりに白ワインビネガーで作る形もあります（新牛蒡とホタルイカのカルパッチョ）。",
+  "pairs": [
+   "ブリ",
+   "みかん",
+   "ホタルイカ",
+   "ごぼう"
+  ],
+  "recipes": [
+   "18386071960229336",
+   "18008757080846092"
+  ],
+  "fits": {
+   "18386071960229336": [
+    "ブリ",
+    "みかん"
+   ],
+   "18008757080846092": [
+    "ホタルイカ",
+    "ごぼう"
+   ]
+  }
+ },
+ {
+  "id": "myoga-ohba",
+  "name": "みょうがと大葉のドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "白ワインビネガー",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "すだち果汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "各少々",
+    "parts": null
+   },
+   {
+    "name": "茗荷",
+    "amount": "1本",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "本"
+    }
+   },
+   {
+    "name": "大葉",
+    "amount": "5枚",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "枚"
+    }
+   }
+  ],
+  "steps": [
+   "茗荷、大葉をみじん切りにする。",
+   "材料を全て混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "カンパチ",
+   "すもも"
+  ],
+  "recipes": [
+   "17947044060213383-2"
+  ],
+  "fits": {
+   "17947044060213383-2": [
+    "カンパチ",
+    "すもも"
+   ]
+  }
+ },
+ {
+  "id": "aojiso",
+  "name": "ケッパー入り青しそドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "青しそドレッシング",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "コルニッション",
+    "amount": "1本",
+    "parts": {
+     "before": "",
+     "value": 1,
+     "value_to": null,
+     "after": "本"
+    }
+   },
+   {
+    "name": "ケッパー酢漬け",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "イタリアンパセリ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩こしょう",
+    "amount": "各少々",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料をボウルに全て入れてよく混ぜる。"
+  ],
+  "note": null,
+  "pairs": [
+   "なす",
+   "牛肉"
+  ],
+  "recipes": [
+   "18300294580169519"
+  ],
+  "fits": {
+   "18300294580169519": [
+    "なす",
+    "牛肉"
+   ]
+  }
+ },
+ {
+  "id": "shoyu-white-balsamic",
+  "name": "しょうゆとホワイトバルサミコのドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ホワイトバルサミコ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "醤油",
+    "amount": "小さじ1/4",
+    "parts": {
+     "before": "小さじ",
+     "value": 0.25,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "適量",
+    "parts": null
+   }
+  ],
+  "steps": [
+   "材料を混ぜ合わせておく。"
+  ],
+  "note": null,
+  "pairs": [
+   "うなぎ",
+   "桃"
+  ],
+  "recipes": [
+   "18118658659908071"
+  ],
+  "fits": {
+   "18118658659908071": [
+    "うなぎ",
+    "桃"
+   ]
+  }
+ },
+ {
+  "id": "ginger-shoyu",
+  "name": "生姜じょうゆレモンドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "醤油",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "レモン汁",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "おろし生姜",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩胡椒",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "サバ"
+  ],
+  "recipes": [
+   "18023539676462289"
+  ],
+  "fits": {
+   "18023539676462289": [
+    "サバ"
+   ]
+  }
+ },
+ {
+  "id": "wasabi",
+  "name": "わさびドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "わさび",
+    "amount": "2センチくらい、お好みで",
+    "parts": null
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "塩",
+    "amount": "少々",
+    "parts": null
+   },
+   {
+    "name": "こしょう",
+    "amount": "少々",
+    "parts": null
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "ズッキーニ",
+   "鴨"
+  ],
+  "recipes": [
+   "18056505988657328"
+  ],
+  "fits": {
+   "18056505988657328": [
+    "ズッキーニ",
+    "鴨"
+   ]
+  }
+ },
+ {
+  "id": "garlic-shoyu",
+  "name": "ニンニク醤油のごま油ドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "漬けダレ",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "お酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ごま油",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   }
+  ],
+  "steps": [
+   "鍋に味醂と酒を入れて沸かし、ボウルに移して冷ます。\n冷めたら醤油とおろしニンニクを加えてよく混ぜ、漬けダレを作る。",
+   "漬けダレにお酢、ごま油を合わせる。"
+  ],
+  "note": "漬けダレは料理酒50ml、本みりん50ml、醤油50ml、おろしニンニク1/2片。",
+  "pairs": [
+   "マグロ"
+  ],
+  "recipes": [
+   "18096993463576377"
+  ],
+  "fits": {
+   "18096993463576377": [
+    "マグロ"
+   ]
+  }
+ },
+ {
+  "id": "nori",
+  "name": "海苔ドレッシング",
+  "group": "和風",
+  "basic": false,
+  "items": [
+   {
+    "name": "海苔の佃煮",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "バルサミコ酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "オリーブオイル",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "マグロ"
+  ],
+  "recipes": [
+   "18024138023399063"
+  ],
+  "fits": {
+   "18024138023399063": [
+    "マグロ"
+   ]
+  }
+ },
+ {
+  "id": "choregi",
+  "name": "チョレギドレッシング",
+  "group": "和風",
+  "basic": true,
+  "items": [
+   {
+    "name": "醤油",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "酢",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "砂糖",
+    "amount": "大さじ1",
+    "parts": {
+     "before": "大さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "ごま油",
+    "amount": "大さじ2",
+    "parts": {
+     "before": "大さじ",
+     "value": 2,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "にんにく(すりおろし)",
+    "amount": "小さじ1",
+    "parts": {
+     "before": "小さじ",
+     "value": 1,
+     "value_to": null,
+     "after": ""
+    }
+   },
+   {
+    "name": "味の素",
+    "amount": "5ふりふりくらい",
+    "parts": {
+     "before": "",
+     "value": 5,
+     "value_to": null,
+     "after": "ふりふりくらい"
+    }
+   }
+  ],
+  "steps": [],
+  "note": null,
+  "pairs": [
+   "きゅうり"
+  ],
+  "recipes": [
+   "18011047781419327"
+  ],
+  "fits": {
+   "18011047781419327": [
+    "きゅうり"
+   ]
+  }
+ }
+]

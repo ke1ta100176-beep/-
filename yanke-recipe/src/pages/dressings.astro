@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import data from '../../data/dressings.json';
+import { recipes } from '../lib/recipes';
+interface Dressing { id: string; name: string; group: string; basic: boolean; items: { name: string; amount: string | null; parts: unknown }[]; steps: string[]; note: string | null; fits: Record<string, string[]>; pairs: string[]; recipes: string[] }
+const all = data as unknown as Dressing[];
+const byId = new Map(recipes.map((r) => [r.id, r]));
+const groups = [
+  { name: '基本のドレッシング', list: all.filter((d) => d.basic) },
+  ...[...new Set(all.map((d) => d.group))].map((g) => ({ name: g, list: all.filter((d) => !d.basic && d.group === g) })),
+].filter((g) => g.list.length);
+// 選べる食材。合うドレッシングが多い順に並べる
+const count = new Map<string, number>();
+all.forEach((d) => d.pairs.forEach((p) => count.set(p, (count.get(p) ?? 0) + 1)));
+const foods = [...count].sort((a, b) => b[1] - a[1]).map(([f]) => f);
+const FIRST = 12;
+---
+<Base title="ドレッシング" description="ドレッシングの材料と作り方だけを集めました。食材に合うものを選べます。">
+  <div class="page">
+    <h1><i lang="en">Dressing</i>ドレッシング</h1>
+    <h2 class="ask">どの食材に合わせますか？</h2>
+    <div class="picks" id="picks" role="group" aria-label="合わせる食材">
+      {foods.map((f, n) => <button type="button" data-food={f} aria-pressed="false" hidden={n >= FIRST}>{f}</button>)}
+      {foods.length > FIRST && <button type="button" id="all-foods" class="plain">ほかの食材</button>}
+    </div>
+    <p id="picked" role="status" hidden></p>
+    {groups.map((g) => <section class="dressings">
+      <h2>{g.name}</h2>
+      {g.list.map((d) => <details id={d.id} data-pairs={JSON.stringify(d.pairs)} open={d.basic}>
+        <summary><b>{d.name}</b><span>{d.items.map((i) => i.name).join('・')}</span></summary>
+        <ul class="ing">{d.items.map((i) => <li><span class="name">{i.name}</span><span class="amount">{i.amount}</span></li>)}</ul>
+        {d.steps.length > 0
+          ? <ol class="how">{d.steps.map((s) => <li>{s}</li>)}</ol>
+          : <p class="how">材料をよく混ぜ合わせる。</p>}
+        {d.note && <p class="note">{d.note}</p>}
+        {d.pairs.length > 0 && <p class="pairs"><span>合う食材</span>{d.pairs.map((p) => <button type="button" data-food={p}>{p}</button>)}</p>}
+        {d.recipes.length > 0 && <>
+          <p class="note">このドレッシングを使った料理</p>
+          <ul class="dishes">{d.recipes.map((id) => byId.get(id)!).map((r) => <li data-foods={JSON.stringify(d.fits[r.id] ?? [])}><a href={`/recipes/${r.id}/`}>
+            <img src={`/photos/${r.photo}-s.webp`} alt="" width="440" height="550" loading="lazy" /><span>{r.title}</span>
+          </a></li>)}</ul>
+        </>}
+      </details>)}
+    </section>)}
+  </div>
+</Base>
+
+<script>
+  const picks = [...document.querySelectorAll<HTMLButtonElement>('#picks [data-food]')];
+  const cards = [...document.querySelectorAll<HTMLDetailsElement>('.dressings details')];
+  const basic = new Set(cards.filter((c) => c.open));
+  const more = document.getElementById('all-foods'), picked = document.getElementById('picked')!;
+  let food = '';
+
+  function show(next: string, jump = false) {
+    food = next;
+    picks.forEach((b) => {
+      const on = b.dataset.food === food;
+      b.setAttribute('aria-pressed', String(on));
+      if (on) b.hidden = false;
+    });
+    let hits = 0;
+    cards.forEach((c) => {
+      const fits = !food || (JSON.parse(c.dataset.pairs!) as string[]).includes(food);
+      c.hidden = !fits;
+      c.open = food ? fits : basic.has(c);
+      if (fits) hits++;
+      // 選んだ食材を使った料理だけを見せる
+      c.querySelectorAll<HTMLElement>('.dishes li').forEach((li) => { li.hidden = !!food && !(JSON.parse(li.dataset.foods!) as string[]).includes(food); });
+    });
+    document.querySelectorAll<HTMLElement>('.dressings').forEach((s) => { s.hidden = !s.querySelector('details:not([hidden])'); });
+    document.querySelector('main')!.classList.toggle('picked', !!food);
+    picked.hidden = !food;
+    picked.textContent = food ? `${food}に合うドレッシング　${hits}種類` : '';
+    const u = food ? `?with=${encodeURIComponent(food)}` : location.pathname;
+    history.replaceState(null, '', u);
+    if (jump) scrollTo({ top: 0 });
+  }
+  picks.forEach((b) => b.addEventListener('click', () => show(b.dataset.food === food ? '' : b.dataset.food!)));
+  document.querySelectorAll<HTMLButtonElement>('.pairs [data-food]').forEach((b) => b.addEventListener('click', () => show(b.dataset.food!, true)));
+  more?.addEventListener('click', () => { picks.forEach((b) => { b.hidden = false; }); more.remove(); });
+
+  const asked = new URLSearchParams(location.search).get('with');
+  if (asked && picks.some((b) => b.dataset.food === asked)) show(asked);
+  // レシピのページから来たときは、そのドレッシングを開く
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target instanceof HTMLDetailsElement) { target.open = true; target.scrollIntoView(); }
+</script>

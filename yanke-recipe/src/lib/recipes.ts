@@ -1,4 +1,5 @@
 import raw from '../../data/recipes.json';
+import pantry from '../../data/pantry.json';
 import coverNames from '../../data/cover-names.json'; // 表紙写真の料理名のうち、データの料理名と言葉が違うもの
 
 type Item = { note: string } | { name: string; amount: string | null; parts: unknown };
@@ -15,9 +16,10 @@ export const recipes = raw as unknown as Recipe[];
 export const FRUIT = '魚介×旬の果物';
 const DRESSING = 'ドレッシング・ソース';
 
-/** 絞り込みに使う分類。旬の月は m1〜m12 */
+/** 絞り込みに使う分類。旬の月は m1〜m12、常備品は「p:名前」 */
 const tagsOf = (r: Recipe) => [...new Set([
   ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...r.months.map((m) => `m${m}`),
+  ...pantry.filter((p) => p.recipes.includes(r.id)).map((p) => `p:${p.name}`),
 ])];
 
 /** ブラウザに渡す検索索引。キーを短くして軽くしている */

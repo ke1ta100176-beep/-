@@ -11,6 +11,8 @@ npm run build    # dist/ に出力
 
 - `data/recipes.json`: サイトが読むデータ。`node scripts/import.mjs <recipes_clean.json>` で作り直す（直接は編集しない）
 - `data/aliases.json`: 「ホタテ・帆立」のような表記の揺れの辞書（同じ手順で作られる）
+- `data/dressings.json`、`data/pantry.json`: ドレッシングのページと、常備品のページのデータ（同じ手順で作られる）
+- `data/moved.json`: まとめ投稿などの重複として外したレシピと、残したレシピの対応。古いURLは残したほうへ送る（同じ手順で作られる）
 - `data/titles-from-covers.json`: 表紙写真から読み取った料理名。取り込み時に優先する（運営者の確認待ち）
 - `public/photos/`: `node scripts/photos.mjs <写真フォルダ>` で作る
 - `data/kitchen.json`: 「やんけの愛用品」に載せる品。1品ごとに `name` のほか、`detail`（種類）、`why`（本人の一言）、`image`（`public/goods/` に置いた画像のパス）、`link`（楽天アフィリエイトのリンク）、`pr`（案件の商品）を書ける。ないものは表示されない。`check` は本人への確認事項で、画面には出ない。画像に使えるのは、本人の写真、メーカーの許可を得た画像、楽天アフィリエイトのリンク作成画面の画像（切り抜きや文字入れは不可で、`link` も必要）だけ
