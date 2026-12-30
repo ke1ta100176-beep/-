@@ -24,3 +24,12 @@ npm run build    # dist/ に出力
 ## 配信
 
 Cloudflare Workers Builds が、作業用ブランチへの push のたびにサイトを作り直して配信する（設定は `wrangler.jsonc`、Node.js の版は `.node-version`）。Cloudflare 側の設定は、Root directory が `/yanke-recipe`、Build command が `npm run build`、Deploy command が `npx wrangler deploy`。
+
+## 合言葉
+
+オープンチャットの参加者だけが見られるように、`worker/` がページ、写真、検索データの手前で合言葉を確かめる。
+
+- 合言葉を変えるときは `printf %s '新しい合言葉' | node scripts/passcode.mjs` を実行し、`worker/passcode.json` をコミットする。合言葉そのものは、コードやコミットには書かない
+- `worker/passcode.json` は確かめるための値だけだが、短い合言葉は総当たりで見つけられる。リポジトリは非公開にしておく
+- 合言葉を変えると、前の合言葉で入った人も入れ直しになる。変えなければ180日は入れ直さずに済む
+- 無料プランの上限は1日10万回の読み込み。超えると、日本時間の朝9時までサイトが開かなくなる
