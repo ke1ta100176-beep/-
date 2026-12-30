@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ぼくのレシピ帖</title>
+<meta name="claude:search" content="個人のレシピ専用サイトの見本。食材や料理名で検索し、種類やタグで絞り込み、材料と作り方を読める。黄色い食卓を真上から見たイラストが目印のレシピ検索サイト。">
+<meta name="description" content="食材や料理名から探せるレシピサイト">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band"><a class="logo" href="#home-top">ぼくのレシピ帖</a><nav><a href="#list">レシピ一覧</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></nav></header>
+<main>
+  <div id="home">
+    <div class="hero">
+      <div class="say">
+        <h1>冷蔵庫の食材から<br>レシピを探す</h1>
+        <form id="search" role="search"><input id="q" type="search" aria-label="食材や料理名で検索" placeholder="例：鶏むね ねぎ" autocomplete="off" enterkeyhint="search"><button>検索</button></form>
+        <p id="hit" aria-live="polite"></p>
+        <div class="chips"><button type="button" data-word="鶏肉">鶏肉</button><button type="button" data-word="豚肉">豚肉</button><button type="button" data-word="卵">卵</button><button type="button" data-word="豆腐">豆腐</button><button type="button" data-word="キャベツ">キャベツ</button><button type="button" data-word="ツナ">ツナ</button></div>
+      </div>
+      <div id="table"></div>
+    </div>
+    <section class="band" id="list">
+      <div class="filters"><div class="tabs" id="cats" role="group" aria-label="料理の種類"></div><div class="chips" id="tags" role="group" aria-label="タグで絞り込み"></div></div>
+      <div class="bar"><h2 id="count"></h2><button type="button" id="clear" hidden>条件をクリア</button><label>並び順 <select id="sort"><option value="new">新着順</option><option value="pick">おすすめ順</option><option value="time">調理時間が短い順</option></select></label></div>
+      <ul class="grid" id="grid"></ul>
+      <div id="none" hidden><p>条件に合うレシピがありませんでした。食材をひとつ減らすか、絞り込みを外してみてください。</p><button type="button">すべてのレシピを見る</button></div>
+    </section>
+  </div>
+  <article id="recipe" hidden></article>
+</main>
+<footer class="band"><a class="logo" href="#home-top">ぼくのレシピ帖</a><p>これは見本サイトです。サイト名・レシピ・イラストはすべて仮のものです。</p></footer>
+<script src="recipes.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
