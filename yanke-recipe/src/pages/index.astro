@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { types, occasions, inCategory, popular, season } from '../lib/recipes';
+const seasons = Array.from({ length: 12 }, (_, n) => season(n + 1));
+const now = Number(new Date().toLocaleString('en', { timeZone: 'Asia/Tokyo', month: 'numeric' }));
+const link = (c: string) => `/recipes/?cat=${encodeURIComponent(c)}`;
+// もくじの写真は、ほかの項目と重ならない人気の料理を選ぶ
+const used = new Set<string>();
+const cover = (c: string) => {
+  const r = inCategory(c).find((x) => !used.has(x.p)) ?? inCategory(c)[0];
+  used.add(r.p);
+  return r.p;
+};
+const toc = [{ name: '種類からえらぶ', items: types }, { name: '用途からえらぶ', items: occasions }];
+---
+<Base here="/">
+  <div class="intro-block">
+    <h1>元料理人の、<br />おもてなしごはん。</h1>
+    <form action="/recipes/" role="search">
+      <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名" aria-label="食材や料理名で検索" />
+      <button class="fill">さがす</button>
+    </form>
+  </div>
+
+  <section class="shelf" id="season">
+    <div class="shelf-head"><h2><span id="month">{now}</span>月の旬を味わう</h2><a id="season-all" href={link(`m${now}`)}>すべて見る</a></div>
+    <div class="cats" role="group" aria-label="月をえらぶ">
+      {seasons.map(({ month }) => <button type="button" data-month={month} aria-pressed={month === now ? 'true' : 'false'}>{month}月</button>)}
+    </div>
+    {seasons.map(({ month, rows }) => <ul class="row" data-row={month} hidden={month !== now}>{rows.slice(0, 10).map((r) => <Card r={r} />)}</ul>)}
+  </section>
+
+  {toc.map((t) => <section class="page">
+    <h2>{t.name}</h2>
+    <ul class="toc">{t.items.map((c) => <li><a href={link(c)}>
+      <img src={`/photos/${cover(c)}-s.webp`} alt="" width="440" height="550" loading="lazy" />
+      <b>{c}</b><span>{inCategory(c).length}品</span>
+    </a></li>)}</ul>
+  </section>)}
+
+  <section class="shelf">
+    <div class="shelf-head"><h2>人気のレシピ</h2><a href="/recipes/?sort=popular">すべて見る</a></div>
+    <ul class="row">{popular.slice(0, 10).map((r) => <Card r={r} />)}</ul>
+  </section>
+</Base>
+
+<script>
+  import { listenHearts, paintHearts } from '../lib/favorites';
+  listenHearts();
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-month]')];
+  function show(month: number) {
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.month) === month)));
+    document.querySelectorAll<HTMLElement>('[data-row]').forEach((r) => { r.hidden = Number(r.dataset.row) !== month; });
+    document.getElementById('month')!.textContent = String(month);
+    (document.getElementById('season-all') as HTMLAnchorElement).href = `/recipes/?cat=m${month}`;
+    const b = buttons[month - 1], bar = b.parentElement!;
+    bar.scrollLeft = b.offsetLeft - bar.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2;
+    paintHearts();
+  }
+  buttons.forEach((b) => b.addEventListener('click', () => show(Number(b.dataset.month))));
+  show(new Date().getMonth() + 1); // サイトを作り直さなくても、開いた日の月になる
+</script>

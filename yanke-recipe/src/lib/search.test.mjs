@@ -7,7 +7,7 @@ import { find } from './search.mjs';
 const read = (n) => JSON.parse(readFileSync(new URL(`../../data/${n}`, import.meta.url), 'utf8'));
 const recipes = read('recipes.json');
 const aliases = read('aliases.json');
-const idx = recipes.map((r) => ({ t: r.title, l: r.likes, d: r.date, c: r.categories, tk: r.search.title_keys, ik: r.search.ingredient_keys, x: r.search.text }));
+const idx = recipes.map((r) => ({ t: r.title, l: r.likes, d: r.date, c: [...r.types, ...r.occasions], tk: r.search.title_keys, ik: r.search.ingredient_keys, x: r.search.text }));
 const q = (o) => find(idx, o, aliases);
 const names = (o) => q(o).map((r) => r.t);
 
@@ -40,6 +40,6 @@ test('空白で区切ると両方を含むものだけ', () => {
 });
 test('イカでスイカだけのレシピを拾わない', () => assert.ok(!names({ q: 'いか' }).includes('スイカのガスパチョ')));
 test('カテゴリで絞れる・該当なしは0件', () => {
-  assert.ok(q({ cat: '前菜' }).every((r) => r.c.includes('前菜')));
+  assert.ok(q({ cat: recipes[0].types[0] }).every((r) => r.c.includes(recipes[0].types[0])));
   assert.equal(q({ q: 'ありえない食材' }).length, 0);
 });

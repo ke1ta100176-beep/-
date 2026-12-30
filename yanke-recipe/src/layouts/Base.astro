@@ -1,6 +1,6 @@
 ---
 import '../styles.css';
-const { title, description = '元料理人ヤンケのおもてなしレシピを、食材や料理名から探せます。' } = Astro.props;
+const { title, here = '', description = '元料理人ヤンケのおもてなしレシピを、食材や料理名から探せます。' } = Astro.props;
 ---
 <!doctype html>
 <html lang="ja">
@@ -13,9 +13,14 @@ const { title, description = '元料理人ヤンケのおもてなしレシピ�
     <title>{title ? `${title}｜ヤンケレシピ帳` : 'ヤンケレシピ帳'}</title>
   </head>
   <body>
-    <header class="site"><a href="/recipes/">ヤンケレシピ帳</a></header>
+    <header class="site"><a href="/">ヤンケレシピ帳</a></header>
     <main><slot /></main>
     <p id="toast" role="status"></p>
-    <footer class="site">© @yanke_recipe</footer>
+    <footer class="site"><a href="https://www.instagram.com/yanke_recipe/" target="_blank" rel="noopener">@yanke_recipe</a></footer>
+    <nav class="tabs" aria-label="メニュー">
+      {[['/', 'もくじ'], ['/recipes/', 'さがす'], ['/recipes/?cat=fav', 'お気に入り'], ['/kitchen/', '台所']].map(([href, name]) => (
+        <a href={href} aria-current={here === href ? 'page' : undefined}>{name}</a>
+      ))}
+    </nav>
   </body>
 </html>

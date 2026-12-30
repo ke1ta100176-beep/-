@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import groups from '../../data/kitchen.json';
+import aliases from '../../data/aliases.json';
+import { index } from '../lib/recipes';
+import { find } from '../lib/search.mjs';
+const count = (q: string) => find(index, { q }, aliases).length;
+---
+<Base title="ヤンケの台所" here="/kitchen/" description="レシピによく出てくる調味料とハーブ。">
+  <div class="page">
+    <h1>ヤンケの台所</h1>
+    <p>レシピによく出てくる調味料とハーブです。名前を押すと、それを使うレシピを見られます。</p>
+    {groups.map((g) => <section>
+      <h2>{g.group}</h2>
+      <ul class="toc">{g.items.map((i) => <li><a href={`/recipes/?q=${encodeURIComponent(i.name)}`}><b>{i.name}</b><span>{count(i.name)}品</span></a></li>)}</ul>
+    </section>)}
+    <section>
+      <h2>おすすめの塩</h2>
+      <ul class="toc"><li><div><b><i class="pr">PR</i>アルペンザルツ</b></div></li></ul>
+      <p class="note">PR（企業案件）として紹介している商品です。レシピの「塩」は、お手持ちの塩でも作れます。</p>
+    </section>
+  </div>
+</Base>

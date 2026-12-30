@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { recipes } from '../../lib/recipes';
+import Card from '../../components/Card.astro';
+import { recipes, inCategory } from '../../lib/recipes';
 export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
 const { r } = Astro.props;
 const missing = r.steps.length === 0, cut = r.review.includes('steps_cut');
@@ -10,6 +11,8 @@ const facts = [
   ['難易度', r.difficulty ? '★'.repeat(r.difficulty) + '☆'.repeat(5 - r.difficulty) : ''],
 ].filter(([, v]) => v);
 const scalable = r.ingredients.some((g) => g.items.some((i) => 'name' in i && i.parts));
+const kind = r.types[0] ?? '';
+const related = kind ? inCategory(kind).filter((x) => x.i !== r.id).slice(0, 8) : [];
 // 調理モードは大きな文字で折り返すので、原文の改行を区切りの空白に置き換える
 const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n/g, '　');
 ---
@@ -24,6 +27,7 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
       </div>
       {r.intro && <p class="intro">{r.intro}</p>}
       {facts.length > 0 && <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd data-fact={k}>{v}</dd></div>)}</dl>}
+      <a class="movie" href={r.url} target="_blank" rel="noopener">動画を見る<small>Instagram</small></a>
 
       <section id="ingredients">
         <div class="heading">
@@ -61,10 +65,12 @@ const flow = (s: string) => s.replace(/([。、！？!?])\n/g, '$1').replace(/\n
         {(missing || cut) && <p class="note">{cut ? '続きの' : ''}作り方は、Instagramの投稿でご覧ください。</p>}
       </section>
 
-      <a class="insta" href={r.url} target="_blank" rel="noopener">Instagramで動画を見る</a>
-      <p><a href="/recipes/">ほかのレシピをさがす</a></p>
     </div>
   </article>
+  {related.length > 0 && <section class="shelf">
+    <div class="shelf-head"><h2>ほかの{kind}</h2><a href={`/recipes/?cat=${encodeURIComponent(kind)}`}>すべて見る</a></div>
+    <ul class="row">{related.map((x) => <Card r={x} />)}</ul>
+  </section>}
 
   {!missing && <dialog id="cook" aria-label="調理モード">
     <header>

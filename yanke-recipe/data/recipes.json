@@ -143,9 +143,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -318,10 +322,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉",
@@ -512,9 +520,13 @@
   "review": [
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レバー",
@@ -714,10 +726,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レバー"
@@ -878,9 +894,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ブルーベリー",
@@ -1005,9 +1025,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "柿",
@@ -1170,10 +1194,14 @@
   "review": [
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -1367,10 +1395,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -1476,10 +1508,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご",
@@ -1675,10 +1711,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -1806,10 +1846,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "みかん",
@@ -1946,10 +1990,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "サバ",
@@ -2101,10 +2149,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "みかん",
@@ -2266,9 +2318,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉",
@@ -2435,7 +2491,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -2529,9 +2589,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく"
@@ -2638,9 +2702,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -2800,10 +2868,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -2983,10 +3055,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -3079,9 +3155,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく"
@@ -3252,10 +3332,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく",
@@ -3384,9 +3468,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -3547,10 +3635,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -3699,7 +3791,11 @@
   "review": [
    "possible_duplicate"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく",
@@ -3867,10 +3963,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -4002,9 +4102,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし",
@@ -4172,10 +4276,14 @@
    "title",
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご",
@@ -4340,9 +4448,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "うなぎ"
@@ -4473,9 +4585,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "うなぎ",
@@ -4629,9 +4745,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "うなぎ"
@@ -4801,7 +4921,11 @@
    "title",
    "possible_duplicate"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ぶどう",
@@ -5027,9 +5151,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パイナップル"
@@ -5163,10 +5291,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "桃",
@@ -5341,10 +5473,14 @@
   "review": [
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -5584,9 +5720,13 @@
   "review": [
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -5729,9 +5869,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし",
@@ -5816,9 +5960,13 @@
    "steps_missing",
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -5948,10 +6096,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -6101,9 +6253,13 @@
   "review": [
    "steps_cut"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カンパチ",
@@ -6207,9 +6363,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -6354,9 +6514,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -6529,10 +6693,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カンパチ",
@@ -6642,9 +6810,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "スモークサーモン"
@@ -6785,9 +6957,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -6920,9 +7096,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏ハツ"
@@ -7044,10 +7224,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -7157,9 +7341,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アンチョビ"
@@ -7265,7 +7453,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チーズ",
@@ -7400,10 +7592,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パスタ",
@@ -7530,9 +7726,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "砂肝"
@@ -7618,9 +7818,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "アジ",
@@ -7752,9 +7956,13 @@
   "review": [
    "steps_cut"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ"
@@ -7913,9 +8121,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタルイカ"
@@ -8031,9 +8243,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごぼう",
@@ -8224,7 +8440,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご"
@@ -8343,7 +8563,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも"
@@ -8564,9 +8788,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -8754,9 +8982,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ",
@@ -8932,9 +9164,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ",
@@ -9129,9 +9365,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "キャベツ",
@@ -9273,7 +9513,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アスパラガス",
@@ -9399,9 +9643,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごぼう",
@@ -9526,10 +9774,14 @@
    "title",
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ"
@@ -9686,9 +9938,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -9818,10 +10074,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カンパチ",
@@ -9943,10 +10203,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ"
@@ -10150,7 +10414,11 @@
    "20歳未満の飲酒は法律で禁止されています。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート"
@@ -10273,9 +10541,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -10398,9 +10670,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "菜の花"
@@ -10541,7 +10817,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご"
@@ -10706,9 +10986,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉",
@@ -10869,9 +11153,13 @@
    "20歳未満の飲酒は法律で禁止されています。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート"
@@ -11006,9 +11294,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "金柑"
@@ -11212,9 +11504,13 @@
    "自己責任でお願いします"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -11373,10 +11669,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "白子",
@@ -11502,10 +11802,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -11688,9 +11992,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "白子",
@@ -11860,9 +12168,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ビーツ",
@@ -12042,10 +12354,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -12262,9 +12578,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -12419,10 +12739,14 @@
    "title",
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -12612,9 +12936,13 @@
    "title",
    "possible_duplicate"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -12781,9 +13109,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -12915,9 +13247,13 @@
    "カリフラワーピューレは過去動画をご覧下さい。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -13020,7 +13356,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カリフラワー"
@@ -13203,9 +13543,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -13389,7 +13733,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "塩",
@@ -13539,10 +13887,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "洋梨",
@@ -13729,9 +14081,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -13893,9 +14249,13 @@
    "洋梨のコンポートは期限チェックをしていないので日持ちは分かりません。2〜3日で食べ切っていただくことを推奨します。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "洋梨"
@@ -14028,9 +14388,13 @@
    "title",
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉",
@@ -14203,9 +14567,13 @@
    "期限チェックをしていないので日持ちは分かりません。2〜3日で食べ切っていただくことを推奨します。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "洋梨",
@@ -14334,7 +14702,11 @@
    "期限チェックをしていないので日持ちは分かりません。2〜3日で食べ切っていただくことを推奨します。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "洋梨"
@@ -14500,10 +14872,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -14677,9 +15053,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -14803,10 +15183,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -14905,9 +15289,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -15097,9 +15485,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ソーセージ",
@@ -15256,9 +15648,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -15390,7 +15786,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カリフラワー"
@@ -15542,9 +15942,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -15717,7 +16121,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -15849,7 +16257,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "里芋"
@@ -15966,9 +16378,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -16157,9 +16573,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カニ",
@@ -16383,9 +16803,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -16523,9 +16947,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -16658,9 +17086,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -16845,9 +17277,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -17040,9 +17476,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚"
@@ -17189,9 +17629,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブルーチーズ",
@@ -17361,9 +17805,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レモン",
@@ -17563,10 +18011,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚"
@@ -17696,10 +18148,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく",
@@ -17889,7 +18345,11 @@
    "title",
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -18054,10 +18514,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご",
@@ -18274,7 +18738,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "なす",
@@ -18461,10 +18929,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚",
@@ -18626,7 +19098,11 @@
    "撹拌したあとの絞りカスはセミドライトマトのペーストとして使えます。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -18804,9 +19280,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚"
@@ -18958,9 +19438,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚",
@@ -19165,7 +19649,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉",
@@ -19330,7 +19818,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ぶどう",
@@ -19528,9 +20020,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鴨"
@@ -19687,10 +20183,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -19828,10 +20328,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ぶどう",
@@ -19978,7 +20482,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "塩",
@@ -20158,9 +20666,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マンゴー",
@@ -20388,7 +20900,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パイナップル",
@@ -20574,10 +21090,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -20765,9 +21285,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パイナップル"
@@ -20903,9 +21427,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし",
@@ -21039,9 +21567,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "しらす"
@@ -21166,7 +21698,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし"
@@ -21317,9 +21853,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鱧",
@@ -21497,10 +22037,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -21716,9 +22260,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桃",
@@ -21980,9 +22528,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桃",
@@ -22198,7 +22750,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブルーチーズ",
@@ -22414,9 +22970,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく"
@@ -22579,9 +23139,13 @@
    "カマンベールはなくてもサラダとして成立しています"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく"
@@ -22793,9 +23357,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -22933,9 +23501,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -23063,9 +23635,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちじく"
@@ -23265,7 +23841,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桃"
@@ -23410,9 +23990,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -23598,7 +24182,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "メロン"
@@ -23786,10 +24374,14 @@
    "title",
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -24013,10 +24605,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "キウイ",
@@ -24253,9 +24849,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -24398,7 +24998,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし"
@@ -24528,7 +25132,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし"
@@ -24698,9 +25306,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ソーセージ"
@@ -24886,9 +25498,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -25065,9 +25681,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -25297,9 +25917,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -25449,9 +26073,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -25614,9 +26242,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -25743,7 +26375,11 @@
   "review": [
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -25923,9 +26559,13 @@
    "今回のひよこ豆は利便性を優先して、そのまま使える水煮を使用しましたが、ご自身で炊いたひよこ豆のが圧倒的に美味しいです。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ビーツ"
@@ -26079,9 +26719,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "なす"
@@ -26334,9 +26978,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ"
@@ -26511,7 +27159,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "なす",
@@ -26669,9 +27321,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮎"
@@ -26847,9 +27503,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -27047,9 +27707,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牛肉"
@@ -27229,9 +27893,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ",
@@ -27494,9 +28162,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -27758,9 +28430,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カニ",
@@ -27912,9 +28588,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タコ",
@@ -28128,9 +28808,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ",
@@ -28339,9 +29023,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ"
@@ -28503,9 +29191,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ"
@@ -28706,9 +29398,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ"
@@ -28809,9 +29505,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご",
@@ -29061,10 +29761,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ"
@@ -29306,9 +30010,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カンパチ"
@@ -29494,9 +30202,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "そら豆",
@@ -29720,9 +30432,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "酒粕",
@@ -29900,10 +30616,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "甘夏",
@@ -30100,9 +30820,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "クリームチーズ",
@@ -30326,9 +31050,13 @@
    "title",
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サワラ",
@@ -30568,9 +31296,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -30806,7 +31538,11 @@
    "title",
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート"
@@ -31105,9 +31841,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アジ"
@@ -31318,7 +32058,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんじん"
@@ -31528,9 +32272,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "枝豆",
@@ -31736,9 +32484,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちご",
@@ -32005,9 +32757,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごぼう",
@@ -32131,7 +32887,11 @@
   "review": [
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちご"
@@ -32418,10 +33178,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -32594,9 +33358,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -32787,9 +33555,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉",
@@ -32992,9 +33764,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サバ",
@@ -33163,9 +33939,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サバ"
@@ -33369,9 +34149,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも",
@@ -33615,9 +34399,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -33793,9 +34581,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -33904,10 +34696,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アスパラガス",
@@ -34105,9 +34901,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんにく"
@@ -34279,9 +35079,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "菜の花",
@@ -34402,9 +35206,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "スモークサーモン"
@@ -34637,7 +35445,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パスタ"
@@ -34798,7 +35610,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも"
@@ -34975,9 +35791,13 @@
    "title",
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉"
@@ -35152,7 +35972,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ローズマリー",
@@ -35428,9 +36252,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レモン"
@@ -35606,9 +36434,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも",
@@ -35858,9 +36690,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも"
@@ -36159,9 +36995,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ",
@@ -36311,9 +37151,13 @@
    "牡蠣の大きさによって加熱時間は調整してください。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -36508,7 +37352,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桜エビ",
@@ -36755,9 +37603,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -36919,7 +37771,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ"
@@ -37072,9 +37928,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -37288,9 +38148,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "キャベツ"
@@ -37507,9 +38371,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタルイカ"
@@ -37673,7 +38541,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "あさり",
@@ -37958,9 +38830,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "クスクス"
@@ -38287,7 +39163,11 @@
   "review": [
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "バナナ"
@@ -38539,9 +39419,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カンパチ",
@@ -38746,7 +39630,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -38960,9 +39848,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ"
@@ -39240,9 +40132,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -39428,9 +40324,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ"
@@ -39636,7 +40536,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -39749,7 +40653,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "バナナ"
@@ -39933,9 +40841,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チーズ",
@@ -40135,7 +41047,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "塩"
@@ -40304,7 +41220,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "バナナ"
@@ -40424,9 +41344,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ローストビーフ"
@@ -40582,7 +41506,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "菊芋"
@@ -40797,9 +41725,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート",
@@ -40996,9 +41928,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "グリンピース"
@@ -41182,9 +42118,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタルイカ"
@@ -41415,9 +42355,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "オレンジ"
@@ -41627,9 +42571,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -41804,7 +42752,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ"
@@ -41968,9 +42920,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いくら",
@@ -42122,9 +43078,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "抹茶",
@@ -42348,7 +43308,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "酒粕",
@@ -42596,9 +43560,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "砂肝",
@@ -42806,9 +43774,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -43022,9 +43994,13 @@
    "手に入りやすいボイルタコを使用しているため、柔らかくは作れません。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "玉ねぎ",
@@ -43137,9 +44113,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タコ"
@@ -43359,9 +44339,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タラ",
@@ -43627,7 +44611,11 @@
   "review": [
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -43835,9 +44823,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート"
@@ -44032,7 +45024,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -44248,9 +45244,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -44465,9 +45465,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サワラ",
@@ -44698,9 +45702,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タコ",
@@ -44840,7 +45848,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "黒豆",
@@ -45077,10 +46089,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -45216,9 +46232,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト",
@@ -45395,9 +46415,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "塩"
@@ -45542,9 +46566,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ロースハム",
@@ -45739,7 +46767,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -45940,7 +46972,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -46138,9 +47174,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "キャベツ"
@@ -46303,9 +47343,13 @@
   "review": [
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "白子",
@@ -46496,9 +47540,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -46622,7 +47670,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも"
@@ -46811,9 +47863,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サバ",
@@ -46937,9 +47993,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "数の子",
@@ -47129,10 +48189,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -47367,10 +48431,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -47623,10 +48691,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -47862,10 +48934,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -48044,9 +49120,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごまめ"
@@ -48197,9 +49277,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "黒豆"
@@ -48342,10 +49426,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -48525,9 +49613,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ",
@@ -48715,9 +49807,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉"
@@ -48908,9 +50004,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レバー",
@@ -49070,10 +50170,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "いちご"
@@ -49294,10 +50398,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ローストビーフ"
@@ -49496,10 +50604,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レバー"
@@ -49639,9 +50751,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんじん"
@@ -49788,10 +50904,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -49938,9 +51058,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -50100,11 +51224,15 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -50210,10 +51338,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "柿",
@@ -50374,10 +51506,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ホタテ"
@@ -50562,10 +51698,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -50782,10 +51922,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -50915,10 +52059,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "金柑",
@@ -51061,10 +52209,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "柿",
@@ -51252,10 +52404,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "金柑"
@@ -51438,10 +52594,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チーズ"
@@ -51619,11 +52779,15 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -51798,7 +52962,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -52042,10 +53210,14 @@
    "赤ワインで炊いたお米はアルコールが飛んでいる想定ではありますが、万が一のことがございますので授乳中や妊娠中の方、未成年の方は控えていただきますようお願い致します。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -52298,9 +53470,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -52438,9 +53614,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣",
@@ -52603,10 +53783,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -52732,9 +53916,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "牡蠣"
@@ -52890,9 +54078,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぶ"
@@ -53113,7 +54305,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "洋梨",
@@ -53284,10 +54480,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぶ",
@@ -53506,9 +54706,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぶ",
@@ -53726,9 +54930,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -53912,10 +55120,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんにく"
@@ -54133,10 +55345,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -54259,9 +55475,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぶ"
@@ -54515,9 +55735,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -54719,10 +55943,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カニ",
@@ -54897,9 +56125,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タコ",
@@ -55186,9 +56418,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ"
@@ -55447,10 +56683,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -55641,7 +56881,11 @@
    "デュクセルのレシピは過去動画をご参照ください。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -55784,7 +57028,11 @@
    "オーブンを180℃で予熱する。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -55944,7 +57192,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "白インゲン豆"
@@ -56107,9 +57359,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごま",
@@ -56305,7 +57561,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "柿",
@@ -56443,9 +57703,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "長芋"
@@ -56622,9 +57886,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レッドキャベツ"
@@ -56793,10 +58061,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "柿"
@@ -56954,9 +58226,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ"
@@ -57114,9 +58390,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -57249,9 +58529,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タコ"
@@ -57393,7 +58677,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "れんこん",
@@ -57562,7 +58850,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タラ",
@@ -57754,7 +59046,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ごぼう"
@@ -57957,9 +59253,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "味噌",
@@ -58201,7 +59501,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カリフラワー"
@@ -58464,7 +59768,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "しょうが"
@@ -58606,7 +59914,11 @@
    "カシューナッツペーストは"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カシューナッツ"
@@ -58731,9 +60043,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ベーコン"
@@ -58958,7 +60274,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レバー"
@@ -59109,9 +60429,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -59334,9 +60658,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉"
@@ -59554,7 +60882,11 @@
    "サウザンドレッシングは冷蔵で三日間保存可能です。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -59729,7 +61061,11 @@
    "アンチョビバターは冷蔵で１週間。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アンチョビ",
@@ -59922,9 +61258,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -60105,9 +61445,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "豚肉"
@@ -60263,7 +61607,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チョコレート"
@@ -60391,7 +61739,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "里芋"
@@ -60540,9 +61892,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "明太子",
@@ -60720,7 +62076,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "カリフラワー",
@@ -60931,9 +62291,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -61199,9 +62563,13 @@
    "title",
    "is_pr"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "明太子",
@@ -61369,9 +62737,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "秋刀魚"
@@ -61507,7 +62879,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -61688,7 +63064,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -61837,7 +63217,11 @@
    "おもてなしアドバイス"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぼちゃ"
@@ -62011,9 +63395,13 @@
    "カレーオイルはカレー粉をオリーブオイルで"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "栗",
@@ -62278,9 +63666,13 @@
    "パンケーキの焼き方は一例です。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "抹茶",
@@ -62486,9 +63878,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タイ"
@@ -62709,7 +64105,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -62858,10 +64258,14 @@
    "リンゴチップ（仕上げ用）:あっても無くても良い。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "りんご",
@@ -62987,7 +64391,11 @@
    "title",
    "is_pr"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ヨーグルト"
@@ -63086,7 +64494,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "さつまいも"
@@ -63233,9 +64645,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -63396,10 +64812,14 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -63548,7 +64968,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -63710,7 +65134,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "馬刺し"
@@ -63881,10 +65309,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -64102,7 +65534,11 @@
    "冷凍保存可能です。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きのこ"
@@ -64282,7 +65718,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぼちゃ",
@@ -64477,7 +65917,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パイナップル"
@@ -64652,9 +66096,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぼちゃ"
@@ -64810,7 +66258,11 @@
    "2.クミン塩は塩とクミンパウダーを1：１で混ぜ合わせたもの。"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぼちゃ"
@@ -64939,7 +66391,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "リコッタ",
@@ -65103,9 +66559,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "酒粕",
@@ -65282,9 +66742,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト",
@@ -65477,9 +66941,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アボカド",
@@ -65664,10 +67132,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -65866,9 +67338,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -66016,10 +67492,14 @@
    "バジルソース：バジルペーストをオリーブオイルで溶いたもの。"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜",
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -66131,7 +67611,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんにく"
@@ -66305,7 +67789,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "スイカ"
@@ -66414,9 +67902,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ソーセージ",
@@ -66560,7 +68052,11 @@
    "このレシピは色々なトマトソースレシピに活用できる"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -66730,10 +68226,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "ブリ",
@@ -67066,10 +68566,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食",
    "記念日・クリスマス"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -67269,7 +68773,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桃"
@@ -67377,7 +68885,11 @@
    "冷蔵庫で2~3日日持ちします"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "にんにく"
@@ -67537,9 +69049,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -67692,9 +69208,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アジ"
@@ -67861,9 +69381,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -68000,7 +69524,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト",
@@ -68186,9 +69714,13 @@
    "[カボチャソース]は①で作ったカボチャペーストに"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "かぼちゃ"
@@ -68354,9 +69886,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -68536,9 +70072,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし"
@@ -68782,9 +70322,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -68922,9 +70466,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "サバ",
@@ -69073,10 +70621,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "カツオ",
@@ -69206,7 +70758,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "梨",
@@ -69360,9 +70916,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "タラ"
@@ -69494,9 +71054,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ぶどう"
@@ -69640,9 +71204,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ソーセージ",
@@ -69782,7 +71350,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -70089,9 +71661,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン",
@@ -70344,9 +71920,13 @@
    "[トマトソース]の作り方は今回は割愛します"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パスタ"
@@ -70523,7 +72103,11 @@
    "フリーザーバックMサイズ１袋に約70gで約1mmの厚み"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "チーズ",
@@ -70709,7 +72293,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ブルーチーズ"
@@ -70904,9 +72492,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "アジ",
@@ -71077,9 +72669,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ゴーヤ",
@@ -71286,10 +72882,14 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "魚介×旬の果物",
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": true,
+  "months": [],
   "search": {
    "title_keys": [
     "桃",
@@ -71474,9 +73074,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "イカ",
@@ -71578,9 +73182,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉"
@@ -71750,7 +73358,11 @@
    "フォンドヴォーペーストはエスビーの1袋16gのものを使用しています"
   ],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "しょうが",
@@ -71976,9 +73588,13 @@
    "胡瓜はすりおろすよりラペを意識すると"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鮭・サーモン"
@@ -72142,9 +73758,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "鶏肉"
@@ -72323,9 +73943,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "きゅうり",
@@ -72467,9 +74091,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "桃",
@@ -72610,9 +74238,13 @@
    "今回使用しているアガーはイナアガーLというものです"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -72776,9 +74408,13 @@
    "なす皮のクロカン：ナスの皮を千切りにし油で揚げてパリパリにしたもの"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "なす",
@@ -72945,7 +74581,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ"
@@ -73107,9 +74747,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -73346,9 +74990,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -73529,9 +75177,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -73728,9 +75380,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -73857,9 +75513,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "マグロ",
@@ -74029,9 +75689,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ"
@@ -74201,9 +75865,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パスタ"
@@ -74376,9 +76044,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "ズッキーニ",
@@ -74516,9 +76188,13 @@
    "プチトマトは入れるタイミングが早過ぎると"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -74677,9 +76353,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "卵"
@@ -74913,9 +76593,13 @@
    "室温が特別暑く無ければ常温でマリネする"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -75121,9 +76805,13 @@
    "ボイルする野菜は"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -75276,9 +76964,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -75559,7 +77251,11 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -75734,9 +77430,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -75905,9 +77605,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト",
@@ -76058,9 +77762,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "大葉",
@@ -76394,9 +78102,13 @@
    "市販でいろんなソースが売っているので"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -76666,9 +78378,13 @@
    "トマトソースが面倒な方は"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "トマト"
@@ -76802,9 +78518,13 @@
    "出汁に使った①の生ハムは"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "レモン",
@@ -76979,9 +78699,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "前菜"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -77241,9 +78965,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -77417,7 +79145,11 @@
   "review": [
    "title"
   ],
-  "categories": [],
+  "types": [],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "じゃがいも"
@@ -77578,9 +79310,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "とうもろこし",
@@ -77770,9 +79506,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -77925,9 +79665,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "しらす",
@@ -78243,9 +79987,13 @@
    "ぶっちゃけホワイトソースめんどいよって人は"
   ],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "明太子"
@@ -78386,9 +80134,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -78647,9 +80399,13 @@
   ],
   "notes": [],
   "review": [],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [
@@ -78804,9 +80560,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "エビ",
@@ -78983,9 +80743,13 @@
   "review": [
    "title"
   ],
-  "categories": [
+  "types": [
    "パスタ・主食"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [
     "パスタ"
@@ -79160,9 +80924,13 @@
    "title",
    "main_ingredient_not_listed"
   ],
-  "categories": [
+  "types": [
    "メイン（肉・魚）"
   ],
+  "occasions": [],
+  "dressing": false,
+  "seafoodFruit": false,
+  "months": [],
   "search": {
    "title_keys": [],
    "ingredient_keys": [

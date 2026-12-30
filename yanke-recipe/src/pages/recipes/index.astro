@@ -1,16 +1,17 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { index, categories } from '../../lib/recipes';
-const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
+import { index, categories, popular } from '../../lib/recipes';
+const first = popular.slice(0, 24);
 ---
-<Base title="レシピをさがす">
+<Base title="レシピをさがす" here="/recipes/">
   <h1 class="visually-hidden">レシピをさがす</h1>
   <form id="search" role="search">
     <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="食材や料理名　例：ホタテ みかん" aria-label="食材や料理名で検索" />
     <div class="cats" role="group" aria-label="カテゴリ">
       <button type="button" data-cat="" aria-pressed="true">すべて</button>
       <button type="button" data-cat="fav" aria-pressed="false">お気に入り</button>
+      <button type="button" data-cat="" data-season aria-pressed="false" hidden></button>
       {categories.map((c) => <button type="button" data-cat={c} aria-pressed="false">{c}</button>)}
     </div>
     <div class="bar">
@@ -64,6 +65,9 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
     more.hidden = hits.length <= shown;
     none.hidden = hits.length > 0;
     none.textContent = onlySaved && !saved.length ? 'まだお気に入りがありません。写真の右上のハートを押すと、ここに集まります。' : '見つかりませんでした。言葉を短くするか、カテゴリを「すべて」にしてみてください。';
+    document.querySelectorAll('.tabs a').forEach((a, n) => { // 下のメニューの「さがす」と「お気に入り」
+      if (n === (onlySaved ? 2 : 1)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
     // 詳細から戻ったときに同じ結果へ戻れるよう、条件と表示件数をURLに残す
     const u = new URLSearchParams();
@@ -83,9 +87,15 @@ const first = [...index].sort((a, b) => b.l - a.l).slice(0, 24);
 
   const u = new URLSearchParams(location.search);
   q.value = u.get('q') ?? '';
+  // 旬の月は、トップから選んできたときだけ絞り込みに出す
+  const season = document.querySelector<HTMLButtonElement>('[data-season]')!;
+  const month = u.get('cat')?.match(/^m([1-9]|1[0-2])$/)?.[1];
+  if (month) Object.assign(season, { hidden: false, textContent: `${month}月の旬` }).dataset.cat = `m${month}`;
+  else { season.remove(); buttons.splice(buttons.indexOf(season), 1); }
   cat = buttons.some((b) => b.dataset.cat === u.get('cat')) ? u.get('cat')! : '';
   sort.value = ['popular', 'new'].includes(u.get('sort') ?? '') ? u.get('sort')! : '';
   shown = Math.min(Math.max(Number(u.get('n')) || PAGE, PAGE), 1000);
   if (u.size) render();
+  buttons.find((b) => cat && b.dataset.cat === cat)?.scrollIntoView({ inline: 'center', block: 'nearest' });
   listenHearts(() => { if (cat === 'fav') render(); });
 </script>
