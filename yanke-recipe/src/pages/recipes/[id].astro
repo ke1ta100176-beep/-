@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import OpenChat from '../../components/OpenChat.astro';
 import Card from '../../components/Card.astro';
-import { recipes, inCategory } from '../../lib/recipes';
+import { recipes, inCategory, startersOf } from '../../lib/recipes';
 import dressings from '../../../data/dressings.json';
 import { stepItems } from '../../lib/stepitems.mjs';
 export const getStaticPaths = () => recipes.map((r) => ({ params: { id: r.id }, props: { r } }));
@@ -15,7 +15,7 @@ const facts = [
   ['難易度', r.difficulty ? '★'.repeat(r.difficulty) + '☆'.repeat(5 - r.difficulty) : ''],
 ].filter(([, v]) => v);
 const scalable = r.ingredients.some((g) => g.items.some((i) => 'name' in i && i.parts));
-const kind = r.types[0] ?? '';
+const kind = startersOf(r.photo).find((s) => !s.startsWith('そのほか')) ?? r.types[0] ?? '';
 const related = kind ? inCategory(kind).filter((x) => x.i !== r.id).slice(0, 8) : [];
 type Named = { name: string; amount: string | null; parts: unknown };
 const refs: number[][][] = stepItems(r.ingredients, r.steps);

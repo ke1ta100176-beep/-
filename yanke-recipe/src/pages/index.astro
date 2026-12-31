@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import OpenChat from '../components/OpenChat.astro';
 import Card from '../components/Card.astro';
-import { types, occasions, inCategory, popular, season } from '../lib/recipes';
+import { starters, STARTERS, types, occasions, inCategory, popular, season } from '../lib/recipes';
 const seasons = Array.from({ length: 12 }, (_, n) => season(n + 1));
 const now = Number(new Date().toLocaleString('en', { timeZone: 'Asia/Tokyo', month: 'numeric' }));
 // 行事が近い間だけ、いちばん上に出す特集。from と to は月×100＋日
@@ -60,7 +60,7 @@ const toc = [{ en: 'Menu', name: '料理の種類', items: types }, { en: 'Occas
     <ul class="tiles">{t.items.map((c) => <li><a href={link(c)}>
       <img src={`/photos/${cover(c)}-s.webp`} alt="" width="440" height="550" loading="lazy" />
       <b>{c}</b><span>{inCategory(c).length}品</span>
-    </a></li>)}</ul>
+    </a>{c === STARTERS && <div class="subs">{starters.map((s) => <a href={link(s)}>{s}<small>{inCategory(s).length}</small></a>)}</div>}</li>)}</ul>
   </section>)}
 
   <section class="page">

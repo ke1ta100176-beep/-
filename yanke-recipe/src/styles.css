@@ -298,3 +298,15 @@ main:not(:has(.event:not([hidden]))) #season .lead li:first-child { flex-basis: 
 .hint { display: block; margin: 0 20px 18px; padding: 13px 16px; border-radius: 6px; background: var(--wash); }
 #ingredients .hint { margin: 14px 0 0; }
 .picked .pairs { display: none; }
+/* 「前菜・サラダ」の細かい分類 */
+.subs { display: flex; gap: 8px; padding: 10px 20px 2px; overflow-x: auto; scrollbar-width: none; }
+.subs button, .subs a { flex: none; white-space: nowrap; display: flex; align-items: center; min-height: 44px; padding: 0 15px; border: 1px solid var(--line); border-radius: 22px; background: none; font-size: .95rem; text-decoration: none; cursor: pointer; }
+.subs small { margin-left: 7px; color: var(--soft); font-size: .8rem; }
+.subs [aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+.subs [aria-pressed="true"] small { color: inherit; }
+.tiles li:has(.subs) { min-width: 0; }
+.tiles .subs { display: grid; grid-auto-flow: column; grid-template-rows: auto auto; grid-auto-columns: max-content; justify-items: start; margin: 0 -20px; padding: 14px 20px 6px; }
+@media (min-width: 640px) {
+  .tiles li:first-child:has(.subs):nth-last-child(n) { grid-column: 1 / -1; display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: center; }
+  .tiles .subs { display: flex; flex-wrap: wrap; margin: 0; padding: 0; }
+}

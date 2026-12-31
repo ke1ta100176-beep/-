@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import { index, categories, popular } from '../../lib/recipes';
+import { index, categories, popular, starters, STARTERS, inCategory } from '../../lib/recipes';
 const first = popular.slice(0, 24);
 ---
 <Base title="レシピをさがす" here="/recipes/">
@@ -13,6 +13,9 @@ const first = popular.slice(0, 24);
       <button type="button" data-cat="fav" aria-pressed="false">お気に入り</button>
       <button type="button" data-cat="" data-season aria-pressed="false" hidden></button>
       {categories.map((c) => <button type="button" data-cat={c} aria-pressed="false">{c}</button>)}
+    </div>
+    <div class="subs" id="subs" role="group" aria-label={`${STARTERS}の種類`} data-parent={STARTERS} hidden>
+      {[STARTERS, ...starters].map((c) => <button type="button" data-cat={c} aria-pressed="false">{c === STARTERS ? 'すべて' : c}<small>{inCategory(c).length}</small></button>)}
     </div>
     <div class="bar">
       <p id="count" aria-live="polite">{index.length}品</p>
@@ -36,6 +39,8 @@ const first = popular.slice(0, 24);
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const q = $<HTMLInputElement>('q'), sort = $<HTMLSelectElement>('sort'), list = $('list'), more = $('more'), none = $('none');
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-cat]')];
+  const subs = $('subs'), parent = subs.dataset.parent!;
+  const isSub = (c: string) => [...subs.querySelectorAll<HTMLElement>('[data-cat]')].some((b) => b.dataset.cat === c);
   const PAGE = 24;
   let shown = PAGE, cat = '';
   const data = fetch('/search.json').then((r) => r.json());
@@ -83,7 +88,9 @@ const first = popular.slice(0, 24);
     document.querySelectorAll('.tabs a').forEach((a, n) => { // 下のメニューの「レシピ」と「お気に入り」
       if (n === (onlySaved ? 2 : 1)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
-    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat)));
+    // 「カルパッチョ」などを選んでいる間も、上の段は「前菜・サラダ」を選んだ形にしておく
+    subs.hidden = !isSub(cat);
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.cat === cat || (b.dataset.cat === parent && isSub(cat) && !subs.contains(b)))));
     // 詳細から戻ったときに同じ結果へ戻れるよう、条件と表示件数をURLに残す
     const u = new URLSearchParams();
     if (q.value.trim()) u.set('q', q.value.trim());
@@ -117,6 +124,10 @@ const first = popular.slice(0, 24);
   sort.value = ['popular', 'new'].includes(u.get('sort') ?? '') ? u.get('sort')! : '';
   shown = Math.min(Math.max(Number(u.get('n')) || PAGE, PAGE), 1000);
   if (u.size) render();
-  buttons.find((b) => cat && b.dataset.cat === cat)?.scrollIntoView({ inline: 'center', block: 'nearest' });
+  subs.hidden = !isSub(cat);
+  buttons.filter((b) => cat && (b.dataset.cat === cat || (b.dataset.cat === parent && isSub(cat) && !subs.contains(b)))).forEach((b) => {
+    const bar = b.parentElement!;
+    bar.scrollLeft = b.offsetLeft - bar.offsetLeft - (bar.clientWidth - b.offsetWidth) / 2;
+  });
   listenHearts(() => { if (cat === 'fav') render(); });
 </script>

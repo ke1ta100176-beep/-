@@ -8,6 +8,7 @@ const read = (n) => JSON.parse(readFileSync(new URL(`../../data/${n}`, import.me
 const recipes = read('recipes.json');
 const aliases = read('aliases.json');
 const covers = read('cover-names.json');
+const starters = read('starters.json');
 const idx = recipes.map((r) => ({ t: r.title, l: r.likes, d: r.date, c: [...r.types, ...r.occasions, ...(r.dressing ? ['ドレッシング・ソース'] : []), ...r.months.map((m) => `m${m}`)], n: covers[r.id], tk: r.search.title_keys, ik: r.search.ingredient_keys, x: r.search.text }));
 const q = (o) => find(idx, o, aliases);
 const names = (o) => q(o).map((r) => r.t);
@@ -72,4 +73,10 @@ test('0品のときは近い料理を出す', () => {
   assert.ok(near(idx, 'ホタテ ドリアン', aliases).every((r) => r.ik.includes('ホタテ')));
   assert.ok(near(idx, 'カルパッチョン', aliases)[0].t.includes('カルパッチョ'));
   assert.equal(near(idx, 'zzzz', aliases).length, 0);
+});
+test('前菜・サラダは、すべて細かい分類のどれかに入っている', () => {
+  const inType = recipes.filter((r) => r.types.includes('前菜・サラダ')).map((r) => r.photo);
+  const placed = new Set(Object.values(starters).flat());
+  assert.deepEqual(inType.filter((p) => !placed.has(p)), []);
+  assert.deepEqual([...placed].filter((p) => !inType.includes(p)), []);
 });

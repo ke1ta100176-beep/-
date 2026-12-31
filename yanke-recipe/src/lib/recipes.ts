@@ -1,5 +1,6 @@
 import raw from '../../data/recipes.json';
 import pantry from '../../data/pantry.json';
+import starterGroups from '../../data/starters.json'; // 「前菜・サラダ」の細かい分け方。写真の番号で書いてある
 import coverNames from '../../data/cover-names.json'; // 表紙写真の料理名のうち、データの料理名と言葉が違うもの
 
 type Item = { note: string } | { name: string; amount: string | null; parts: unknown };
@@ -16,9 +17,14 @@ export const recipes = raw as unknown as Recipe[];
 export const FRUIT = '魚介×旬の果物';
 const DRESSING = 'ドレッシング・ソース';
 
+/** 数が多い「前菜・サラダ」の中の、細かい分類 */
+export const STARTERS = '前菜・サラダ';
+export const starters = Object.keys(starterGroups);
+export const startersOf = (photo: string) => Object.entries(starterGroups).filter(([, photos]) => photos.includes(photo)).map(([name]) => name);
+
 /** 絞り込みに使う分類。旬の月は m1〜m12、常備品は「p:名前」 */
 const tagsOf = (r: Recipe) => [...new Set([
-  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...r.months.map((m) => `m${m}`),
+  ...(r.seafoodFruit ? [FRUIT] : []), ...r.types, ...startersOf(r.photo), ...(r.dressing ? [DRESSING] : []), ...r.occasions, ...r.months.map((m) => `m${m}`),
   ...pantry.filter((p) => p.recipes.includes(r.id)).map((p) => `p:${p.name}`),
 ])];
 
