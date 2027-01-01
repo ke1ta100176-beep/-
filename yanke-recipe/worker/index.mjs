@@ -4,6 +4,7 @@ import site from '../data/site.json';
 import conf from './passcode.json';
 import { COOKIE, DAYS, readCookie, tokenFor, valid } from './gate.mjs';
 import { gatePage } from './page.mjs';
+import { candidates, isPage } from './lost.mjs';
 
 function gate(url, status, error) {
   return new Response(gatePage({ origin: url.origin, error, openchat: site.openchat }), {
@@ -43,6 +44,12 @@ export default {
     }
 
     const asset = await env.ASSETS.fetch(request);
+    if (asset.status === 404 && isPage(url.pathname)) {
+      for (const path of candidates(url.pathname)) {
+        const there = await env.ASSETS.fetch(new Request(new URL(path, url.origin), { headers: request.headers }));
+        if (there.status < 400) return new Response(null, { status: 302, headers: { location: path, 'cache-control': 'no-store' } });
+      }
+    }
     const res = new Response(asset.body, asset);
     // 写真は端末にだけ1週間残し、読み込みの回数を減らす
     res.headers.set('cache-control', /^\/photos\//.test(url.pathname) && asset.ok ? 'private, max-age=604800' : 'private, max-age=0, must-revalidate');
