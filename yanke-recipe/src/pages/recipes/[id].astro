@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import OpenChat from '../../components/OpenChat.astro';
+import Contact from '../../components/Contact.astro';
 import Card from '../../components/Card.astro';
 import { recipes, inCategory, startersOf } from '../../lib/recipes';
 import dressings from '../../../data/dressings.json';
@@ -70,7 +70,7 @@ const uses = refs.map((step) => step.map(([g, i]) => r.ingredients[g].items[i] a
         {r.notes.map((n) => <p class="note">{n}</p>)}
         {(missing || cut) && <p class="note">{cut ? '続きの' : ''}作り方は、Instagramの投稿でご覧ください。</p>}
       </section>
-      <OpenChat text="作ったら、オープンチャットで写真を見せてください。" />
+      <Contact text="作ったら、ぜひ見せてください。ストーリーで @yanke_recipe をタグ付けするか、DMでお待ちしています。" />
     </div>
   </article>
   {related.length > 0 && <section class="shelf">

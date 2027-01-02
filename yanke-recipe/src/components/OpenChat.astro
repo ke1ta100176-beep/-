@@ -1,9 +1,0 @@
----
-// LINEオープンチャットへの控えめな案内。data/site.json の openchat にURLが入るまでは何も出さない
-import site from '../../data/site.json';
-const { text } = Astro.props;
----
-{site.openchat && <aside class="openchat">
-  <p>{text}</p>
-  <a class="wide" href={site.openchat} target="_blank" rel="noopener">オープンチャットをひらく<small>LINE</small></a>
-</aside>}

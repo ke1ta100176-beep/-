@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import OpenChat from '../components/OpenChat.astro';
+import Contact from '../components/Contact.astro';
 import { recipes } from '../lib/recipes';
 // 感謝のメッセージは本人の言葉（2026-12-31）を整えたもの。プロフィールは指示書をもとにした下書きで、本人の確認待ち
 ---
@@ -37,7 +37,7 @@ import { recipes } from '../lib/recipes';
         <li>お気に入りは、お使いのブラウザに保存されます。会員登録はいりません。</li>
       </ul>
       <a class="wide" href="/recipes/">レシピを探す</a>
-      <OpenChat text="サイトの感想やリクエストは、オープンチャットでお待ちしています。" />
+      <Contact join text="サイトの感想やリクエストは、InstagramのDMでお待ちしています。" />
     </section>
   </div>
 </Base>

@@ -208,10 +208,11 @@ h1 i, h2 i { color: var(--ink); }
 .about h2 { padding-bottom: 0; border: 0; }
 .about ul { margin: 14px 0 0; padding-left: 1.2em; }
 a.wide { display: grid; grid-auto-flow: column; place-content: center; place-items: center; gap: 10px; text-decoration: none; }
-.openchat { margin-top: 40px; padding: 20px; border-radius: 6px; background: var(--wash); }
-.openchat p { margin: 0; }
-.openchat .wide { margin-top: 14px; background: #fff; }
-.openchat small { color: var(--soft); }
+.contact { margin-top: 40px; padding: 20px; border-radius: 6px; background: var(--wash); }
+.contact p { margin: 0; }
+.contact .wide { margin-top: 14px; background: #fff; }
+.contact small { color: var(--soft); }
+.contact .join { margin-top: 14px; color: var(--soft); font-size: .9rem; }
 footer.site a { display: inline-block; padding: 10px 12px; }
 .page > h1 { margin-top: 18px; }
 /* 調理モード：手順のすぐ下に、その工程で使う材料と分量 */

@@ -1,0 +1,11 @@
+---
+// 感想や写真の送り先。オープンチャットは発言なしで運営するので、Instagramへ案内する。
+// join を付けると、オープンチャットへの参加の案内も添える（data/site.json の openchat が空なら出ない）
+import site from '../../data/site.json';
+const { text, join = false } = Astro.props;
+---
+<aside class="contact">
+  <p>{text}</p>
+  <a class="wide" href="https://www.instagram.com/yanke_recipe/" target="_blank" rel="noopener">@yanke_recipe をひらく<small>Instagram</small></a>
+  {join && site.openchat && <p class="join">オープンチャットにまだ参加していない方は、<a href={site.openchat} target="_blank" rel="noopener">こちら</a>からどうぞ。</p>}
+</aside>
