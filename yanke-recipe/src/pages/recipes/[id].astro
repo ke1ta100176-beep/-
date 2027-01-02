@@ -70,7 +70,7 @@ const uses = refs.map((step) => step.map(([g, i]) => r.ingredients[g].items[i] a
         {r.notes.map((n) => <p class="note">{n}</p>)}
         {(missing || cut) && <p class="note">{cut ? '続きの' : ''}作り方は、Instagramの投稿でご覧ください。</p>}
       </section>
-      <Contact text="作ったら、ぜひ見せてください。ストーリーで @yanke_recipe をタグ付けするか、DMでお待ちしています。" />
+      <Contact text="このレシピの感想は、インスタのDMやストーリーズのタグ付けでお待ちしています。" />
     </div>
   </article>
   {related.length > 0 && <section class="shelf">
